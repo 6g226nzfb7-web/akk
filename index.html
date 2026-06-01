@@ -1,0 +1,2157 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>180 Дней Свободы — Полная база знаний</title>
+    <!-- Максимально простая и короткая иконка для рабочего стола iPhone (PNG base64) -->
+    <link rel="apple-touch-icon" sizes="180x180" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAGqSURBVHgB7ZjNTsJAEIC/2S62RRLiBdy4GIlHMT7Ag/Bg4sGTiT6F78AD4sUDeIRoFDUx4QlEEmP8gYgpbbu0MztAWXYLk5ZOU0y69Nfubnc/mklnAYQQQvzTPGiPHD6fjwgWQog8QvjdlovFglaLpKkR1RqqBmmSpKpJ0hTVx2YNWc2hqgNyO22Q0+6BvPZtyJvNQEG4DwU5A5A3HwP58FggKURIAiIlATn9LggGpUCitEBSFoG83gLBMCRASgKQtzsg+CsgSRiRlADk7S4I/jIAiZIASF7yALwEQAICnHgFvAQJ4JMWgE+VQHwGwCcAjwOQpIC/ICQrfyIiK+sBkKz8E5gFJPGfAC8BkIAAJ14ALwE5AjzlHwLyPGEtgBElYFx/m6UhY0RZGAykdCF1CoSypU/SP01+WjSwSGNpgqys6S2KUGipSt8hY3B90YctBsAcLTcGKyPQCW2hVrOFDssj+FotDyfF/YM+rA6JliUjGz6fjyig9ZsgQoi85t+jhYFZFyB+1zD/lpX71oUQQhQh9hMJUcYbPJ/6FwWsdvYAAAAASUVORK5CYII=">
+    <link rel="icon" type="image/png" sizes="32x32" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAGUSURBVHgB7ZQ7TsNAEIbfIhRIsAHnABRAAlGxgaKhQJwAAR0SFScg4Qh0lPQA1FAnLIXl2BvhjaNQWGt7Lf/x7Hw78w8AAAAAAH9J1MT5N4RUAH2TzqC1Z5QVRnXkHJVxN8yDFzGKFNYHZm/AHm4O56N6Vh1Po1hBT4xy3IsNmIwMPCwMhU5iIlqnZAHanU1aTSFFTvI57qUGjG9WomVKj2QZIZtASoE0S5BRYCVLwKQwkkjzyMssAS7w8GB2AMhC+pKZJQgj+fAdhG2H8P0DZI24l09rQXxHUE/ZG/ARot9sLxDxLKDedjaD9F6yN2DEKwC3RN85K3GVbA0o8x6wOQC04FnyLmD4eY3o/uCQbA2o8h6Q6QT4KJ/szFtH9GvgPemcZc+qD1B2KABaMi1zeVtHaHX/UWX9Yq0ugDs1cE9D+vbH7b6P0Pp77w+Py+4NtQvOozWpffkYZSZEteuDMkLbfaydrwEAAAAAAIAA/gAPB9A8rQm9w8AAAAASUVORK5CYII=">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="180 Дней">
+    <style>
+        :root {
+            --bg-primary: #0f172a;
+            --bg-secondary: #1e293b;
+            --accent-green: #10b981;
+            --accent-blue: #3b82f6;
+            --accent-red: #ef4444;
+            --accent-amber: #f59e0b;
+            --accent-purple: #a855f7;
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+            --border-color: #334155;
+            --safe-top: env(safe-area-inset-top, 0px);
+            --safe-bottom: env(safe-area-inset-bottom, 0px);
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+        body { background-color: var(--bg-primary); color: var(--text-main); padding-bottom: calc(var(--safe-bottom) + 100px); min-height: 100vh; }
+        .sticky-header-wrapper { position: fixed; top: 0; left: 0; right: 0; background-color: var(--bg-primary); z-index: 1500; padding-top: calc(var(--safe-top) + 10px); padding-bottom: 8px; box-shadow: 0 4px 25px rgba(15, 23, 42, 0.95); border-bottom: 1px solid var(--border-color); display: flex; justify-content: center; }
+        .container { width: 100%; max-width: 600px; margin: 0 auto; padding: 0 16px; }
+        .content-body { margin-top: 210px; }
+
+        /* Закреплённая область — уменьшена ширина, центрирование */
+        .header-dashboard { 
+            background: var(--bg-secondary); 
+            border-radius: 20px; 
+            padding: 12px 20px; 
+            border: 1px solid var(--border-color); 
+            display: inline-flex; 
+            align-items: center; 
+            gap: 20px; 
+            flex-wrap: nowrap;
+            margin: 0 auto;
+            width: auto;
+            max-width: 90%;
+        }
+        .dual-charts-box { display: flex; gap: 12px; align-items: center; flex-shrink: 0; }
+        .progress-container { position: relative; width: 60px; height: 60px; display: flex; align-items: center; justify-content: center; }
+        .progress-svg { transform: rotate(-90deg); width: 60px; height: 60px; }
+        .progress-bg { fill: none; stroke: rgba(51, 65, 85, 0.4); stroke-width: 5; }
+        .progress-bar-global { fill: none; stroke: url(#gradient-global); stroke-width: 5; stroke-linecap: round; transition: stroke-dashoffset 0.5s ease; }
+        .progress-bar-milestone { fill: none; stroke: url(#gradient-milestone); stroke-width: 5; stroke-linecap: round; transition: stroke-dashoffset 0.5s ease; }
+        .progress-text { position: absolute; font-size: 10px; font-weight: 800; text-align: center; line-height: 1.1; }
+        .progress-text span { display: block; font-size: 6px; color: var(--text-muted); font-weight: 400; }
+        .stats-info { flex-grow: 1; min-width: 120px; }
+        .stats-info h2 { font-size: 9px; color: var(--accent-amber); text-transform: uppercase; letter-spacing: 0.5px; white-space: nowrap; }
+        .live-timer { font-size: 13px; font-weight: 800; font-family: monospace; margin: 1px 0; color: #ffffff; }
+        .target-config-inline { display: flex; align-items: center; gap: 4px; font-size: 9px; flex-wrap: wrap; }
+        .target-config-inline input { width: 34px; background: var(--bg-primary); border: 1px solid var(--border-color); color: var(--accent-blue); border-radius: 4px; text-align: center; font-size: 9px; font-weight: bold; padding: 1px; }
+        .btn-sos-circle { width: 46px; height: 46px; border-radius: 50%; background: linear-gradient(135deg, #ef4444, #b91c1c); color: white; border: none; font-weight: 900; font-size: 11px; cursor: pointer; box-shadow: 0 0 8px rgba(239, 68, 68, 0.4); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+        .btn-relapse-trigger { background: rgba(239, 68, 68, 0.12); color: var(--accent-red); border: 1px solid rgba(239, 68, 68, 0.25); padding: 2px 5px; font-size: 8px; font-weight: 700; border-radius: 4px; cursor: pointer; text-transform: uppercase; display: inline-block; margin-top: 2px; margin-right: 3px; }
+
+        .nav-tabs { display: flex; background: rgba(30, 41, 59, 0.95); border-radius: 20px; padding: 6px; border: 1px solid var(--border-color); position: fixed; bottom: calc(var(--safe-bottom) + 12px); left: 12px; right: 12px; max-width: 576px; margin: 0 auto; z-index: 1000; backdrop-filter: blur(10px); overflow-x: auto; scrollbar-width: none; }
+        .nav-tabs::-webkit-scrollbar { display: none; }
+        .tab-btn { flex: 1; min-width: 75px; background: none; border: none; color: var(--text-muted); padding: 12px 2px; font-size: 10px; font-weight: 700; cursor: pointer; border-radius: 14px; text-align: center; white-space: nowrap; }
+        .tab-btn.active { background: var(--bg-primary); color: #ffffff; border: 1px solid rgba(255,255,255,0.1); box-shadow: 0 4px 10px rgba(0,0,0,0.3); }
+
+        .sub-tabs-container { overflow-x: auto; margin-bottom: 15px; padding-bottom: 4px; }
+        .sub-tabs { display: flex; gap: 6px; width: max-content; }
+        .sub-tab-btn { padding: 6px 8px; border: 1px solid var(--border-color); background-color: var(--bg-secondary); border-radius: 20px; font-size: 11px; font-weight: 600; color: var(--text-muted); cursor: pointer; transition: all 0.2s; white-space: nowrap; }
+        .sub-tab-btn.active { background-color: var(--accent-blue); color: white; border-color: var(--accent-blue); }
+        .sub-tab-btn:hover { background-color: rgba(59,130,246,0.2); }
+
+        .tab-content { display: none; }
+        .tab-content.active { display: block; animation: fadeIn 0.2s ease; }
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+        .sub-panel { display: none; }
+        .sub-panel.active { display: block; animation: fadeIn 0.2s ease; }
+
+        .card { background: var(--bg-secondary); border-radius: 18px; padding: 18px; margin-bottom: 16px; border: 1px solid var(--border-color); }
+        .card-title { font-size: 14px; font-weight: 700; margin-bottom: 14px; display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; cursor: pointer; user-select: none; }
+        .collapse-icon { font-size: 12px; color: var(--accent-amber); transition: transform 0.2s; }
+        .collapse-icon.collapsed { transform: rotate(-90deg); }
+        .quote-box { border-left: 4px solid var(--accent-green); padding-left: 12px; font-style: italic; color: var(--text-muted); font-size: 13px; margin-bottom: 16px; }
+        .multi-entry-list { display: flex; flex-direction: column; gap: 10px; }
+        .multi-entry-item { padding: 11px; background: rgba(15, 23, 42, 0.45); border: 1px solid rgba(51, 65, 85, 0.5); border-radius: 10px; font-size: 13px; line-height: 1.45; color: #e2e8f0; white-space: pre-wrap; }
+        .checkbox-container { display: flex; align-items: flex-start; gap: 12px; margin-bottom: 14px; cursor: pointer; }
+        .checkbox-container input { display: none; }
+        .custom-checkbox { width: 22px; height: 22px; border: 2px solid var(--border-color); border-radius: 6px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+        .checkbox-container input:checked + .custom-checkbox { background: var(--accent-green); border-color: var(--accent-green); }
+        .checkbox-container input:checked + .custom-checkbox::after { content: '✓'; color: white; font-size: 14px; font-weight: bold; }
+        .manual-add-row { display: flex; gap: 8px; margin-bottom: 14px; }
+        
+        .slider-group {
+            margin-bottom: 18px;
+        }
+        .slider-group label {
+            display: flex;
+            justify-content: space-between;
+            font-size: 13px;
+            margin-bottom: 8px;
+            align-items: center;
+            color: var(--text-muted);
+            letter-spacing: 0.3px;
+        }
+        .slider-group label span:first-child {
+            font-weight: 500;
+        }
+        .slider-group label span:last-child {
+            font-weight: 600;
+            color: var(--accent-blue);
+            background: rgba(59,130,246,0.12);
+            padding: 2px 8px;
+            border-radius: 20px;
+            font-size: 12px;
+        }
+        .slider-input {
+            width: 100%;
+            -webkit-appearance: none;
+            background: linear-gradient(90deg, var(--accent-blue) 0%, var(--accent-purple) 100%);
+            height: 6px;
+            border-radius: 10px;
+            outline: none;
+            margin: 10px 0 6px;
+        }
+        .slider-input::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            background: white;
+            cursor: pointer;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.3);
+            border: 2px solid var(--accent-purple);
+            transition: 0.1s;
+        }
+        .slider-input::-webkit-slider-thumb:hover {
+            transform: scale(1.2);
+            background: var(--accent-purple);
+        }
+        .slider-input::-moz-range-thumb {
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            background: white;
+            cursor: pointer;
+            border: 2px solid var(--accent-purple);
+        }
+        .slider-input::-webkit-slider-runnable-track {
+            background: transparent;
+        }
+        .slider-input::-moz-range-track {
+            background: transparent;
+        }
+        
+        .text-input, .select-input { width: 100%; background: var(--bg-primary); border: 1px solid var(--border-color); border-radius: 8px; color: var(--text-main); padding: 10px; font-size: 13.5px; outline: none; }
+        .btn-action { width: 100%; border: none; padding: 12px; font-weight: 600; border-radius: 10px; cursor: pointer; font-size: 14px; }
+        .btn-primary { background: var(--accent-blue); color: white; }
+        .btn-secondary { background: var(--border-color); color: var(--text-main); }
+        .btn-breathe-action { background: linear-gradient(135deg, #a855f7, #7c3aed); color: white; border: none; padding: 10px; font-weight: 700; border-radius: 20px; cursor: pointer; font-size: 13px; }
+        .btn-preset-pill { background: rgba(255, 255, 255, 0.05); color: var(--text-muted); border: 1px solid var(--border-color); padding: 6px 14px; border-radius: 20px; font-size: 12px; cursor: pointer; }
+        .btn-preset-pill.active { border-color: var(--accent-purple); background: rgba(168, 85, 247, 0.15); color: white; }
+        .modal { display: none; position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: rgba(15, 23, 42, 0.96); z-index: 2000; padding: 20px; align-items: center; justify-content: center; backdrop-filter: blur(8px); }
+        .modal-content { background: var(--bg-secondary); border: 1px solid var(--border-color); border-radius: 20px; padding: 20px; max-width: 500px; width: 100%; margin: auto; }
+        .plan-list { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+        .plan-list li { padding: 8px 12px; background: rgba(255,255,255,0.03); border-left: 2px solid var(--border-color); font-size: 13px; border-radius: 0 6px 6px 0; color: #cbd5e1; display: flex; align-items: center; gap: 10px; }
+        .plan-list li input[type="checkbox"] { width: 18px; height: 18px; cursor: pointer; accent-color: var(--accent-green); margin-right: 4px; flex-shrink: 0; }
+        .plan-list li label { flex: 1; cursor: pointer; }
+        .plan-block-header { font-size: 12px; font-weight: 800; color: var(--accent-blue); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px; display: flex; align-items: center; gap: 6px; }
+        .inline-date, .inline-time { background: var(--bg-primary); border: 1px solid var(--border-color); border-radius: 6px; color: white; padding: 4px; font-size: 11px; }
+        .badge-rank { background: var(--accent-amber); color: #0f172a; padding: 2px 8px; border-radius: 20px; font-size: 9px; font-weight: bold; }
+        .motivation-placeholder { background: #1e293b; border-radius: 16px; padding: 20px; text-align: center; color: var(--text-muted); font-size: 12px; margin-bottom: 14px; border: 1px dashed var(--border-color); display: flex; flex-direction: column; align-items: center; gap: 12px; }
+        .motivation-placeholder img { max-width: 100%; height: auto; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.3); cursor: pointer; }
+        .refresh-btn { background: var(--bg-primary); border: 1px solid var(--border-color); border-radius: 20px; padding: 4px 12px; font-size: 11px; color: var(--text-muted); cursor: pointer; display: inline-flex; align-items: center; gap: 4px; margin-top: 4px; }
+        .refresh-btn:hover { background: var(--accent-blue); color: white; border-color: var(--accent-blue); }
+        .hidden { display: none !important; }
+        .knowledge-category { margin-bottom: 24px; border: 1px solid var(--border-color); border-radius: 16px; overflow: hidden; background: rgba(15,23,42,0.3); }
+        .knowledge-header { padding: 12px 16px; background: var(--bg-secondary); cursor: pointer; display: flex; justify-content: space-between; align-items: center; font-weight: 700; font-size: 15px; border-bottom: 1px solid var(--border-color); }
+        .knowledge-header span:first-child { display: flex; align-items: center; gap: 8px; }
+        .knowledge-header .collapse-icon { font-size: 14px; transition: transform 0.2s; }
+        .knowledge-header .collapse-icon.collapsed { transform: rotate(-90deg); }
+        .knowledge-body { padding: 16px; transition: all 0.2s; }
+        .knowledge-body.collapsed { display: none; }
+        .knowledge-item { display: flex; align-items: flex-start; gap: 12px; margin-bottom: 12px; padding: 8px; background: rgba(15,23,42,0.5); border-radius: 8px; }
+        .knowledge-item-text { flex: 1; font-size: 12px; line-height: 1.4; white-space: pre-wrap; }
+        .knowledge-item-actions { display: flex; gap: 8px; flex-shrink: 0; align-items: center; }
+        .btn-icon { background: none; border: none; color: var(--text-muted); cursor: pointer; font-size: 16px; padding: 4px; }
+        .btn-icon:hover { color: var(--accent-blue); }
+        .delete-btn:hover { color: var(--accent-red); }
+        .add-item-row { display: flex; gap: 8px; margin: 12px 0 8px; }
+        .badge-count { background: var(--accent-purple); border-radius: 20px; padding: 2px 8px; font-size: 10px; font-weight: normal; margin-left: 8px; }
+        .resources-block { margin-top: 20px; padding-top: 16px; border-top: 1px solid var(--border-color); }
+
+        .breathe-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 12px;
+            margin-top: 16px;
+        }
+        .breathe-card {
+            background: radial-gradient(circle at top right, rgba(168, 85, 247, 0.12), rgba(30, 41, 59, 0.7));
+            border: 1px solid rgba(168, 85, 247, 0.2);
+            border-radius: 20px;
+            padding: 14px 8px;
+            text-align: center;
+            backdrop-filter: blur(4px);
+        }
+        .breathe-title {
+            font-size: 10px;
+            font-weight: 700;
+            margin-bottom: 8px;
+            color: var(--accent-purple);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        .breathe-visual {
+            position: relative;
+            width: 70px;
+            height: 70px;
+            margin: 8px auto;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .breathe-ring-outer {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            border: 1.5px dashed rgba(168, 85, 247, 0.3);
+            transition: transform 0.1s linear;
+        }
+        .breathe-ring-fill {
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(168, 85, 247, 0.4), rgba(59, 130, 246, 0.1));
+            border: 1.5px solid var(--accent-purple);
+            transition: transform 0.4s cubic-bezier(0.2, 0.9, 0.4, 1.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .breathe-state {
+            font-size: 8px;
+            font-weight: 700;
+            text-transform: uppercase;
+            color: white;
+        }
+        .breathe-clock {
+            font-size: 18px;
+            font-weight: 600;
+            font-family: monospace;
+            margin: 6px 0;
+            color: var(--text-main);
+        }
+        .breathe-select {
+            width: 80px;
+            background: var(--bg-primary);
+            border: 1px solid var(--border-color);
+            border-radius: 14px;
+            color: white;
+            font-size: 9px;
+            padding: 4px;
+            margin: 6px auto;
+            text-align: center;
+            display: block;
+        }
+        .breathe-btn {
+            background: rgba(168,85,247,0.2);
+            border: 1px solid rgba(168,85,247,0.4);
+            border-radius: 20px;
+            color: white;
+            font-size: 10px;
+            font-weight: 600;
+            padding: 6px 0;
+            width: 85%;
+            cursor: pointer;
+            transition: all 0.2s;
+            margin-top: 4px;
+        }
+        .breathe-btn:hover { background: var(--accent-purple); border-color: var(--accent-purple); }
+
+        .therapist-wrapper {
+            display: flex;
+            flex-direction: row;
+            gap: 12px;
+            background: var(--bg-secondary);
+            border-radius: 24px;
+            border: 1px solid var(--border-color);
+            overflow: hidden;
+        }
+        .therapist-chat-area {
+            flex: 3;
+            display: flex;
+            flex-direction: column;
+            background: var(--bg-primary);
+            min-height: 460px;
+        }
+        .therapist-header {
+            padding: 12px 16px;
+            background: var(--bg-secondary);
+            border-bottom: 1px solid var(--border-color);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .therapist-avatar {
+            width: 36px;
+            height: 36px;
+            background: linear-gradient(135deg, var(--accent-purple), var(--accent-blue));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+        }
+        .therapist-name {
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .therapist-status {
+            font-size: 10px;
+            color: var(--accent-green);
+        }
+        .chat-messages {
+            flex: 1;
+            overflow-y: auto;
+            padding: 16px;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            background: var(--bg-primary);
+        }
+        .message {
+            display: flex;
+            gap: 10px;
+            max-width: 85%;
+        }
+        .message.bot { align-self: flex-start; }
+        .message.user { align-self: flex-end; flex-direction: row-reverse; }
+        .message-avatar {
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            background: var(--bg-secondary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 12px;
+            flex-shrink: 0;
+        }
+        .message.bot .message-avatar { background: var(--accent-purple); }
+        .message.user .message-avatar { background: var(--accent-blue); }
+        .message-bubble {
+            background: var(--bg-secondary);
+            padding: 10px 14px;
+            border-radius: 18px;
+            font-size: 13px;
+            line-height: 1.4;
+            border: 1px solid var(--border-color);
+        }
+        .message.user .message-bubble { background: var(--accent-blue); border: none; color: white; }
+        .chat-input-row {
+            display: flex;
+            border-top: 1px solid var(--border-color);
+            background: var(--bg-secondary);
+            padding: 10px;
+            gap: 8px;
+        }
+        .chat-input-row input {
+            flex: 1;
+            background: var(--bg-primary);
+            border: none;
+            border-radius: 24px;
+            padding: 10px 16px;
+            color: white;
+            outline: none;
+        }
+        .chat-send-btn {
+            background: var(--accent-purple);
+            border: none;
+            border-radius: 24px;
+            padding: 0 18px;
+            font-weight: bold;
+            color: white;
+            cursor: pointer;
+        }
+        .history-sidebar {
+            flex: 1;
+            background: var(--bg-secondary);
+            border-left: 1px solid var(--border-color);
+            padding: 12px;
+            overflow-y: auto;
+            max-height: 460px;
+        }
+        .history-title {
+            font-size: 11px;
+            font-weight: 700;
+            margin-bottom: 10px;
+            color: var(--accent-amber);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .history-clear {
+            background: none;
+            border: none;
+            color: var(--accent-red);
+            font-size: 9px;
+            cursor: pointer;
+        }
+        .history-item {
+            padding: 5px 8px;
+            margin-bottom: 6px;
+            background: rgba(15,23,42,0.4);
+            border-radius: 10px;
+            font-size: 10px;
+            cursor: pointer;
+            transition: 0.1s;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        .history-item:hover { background: rgba(168,85,247,0.2); }
+        .badge-danger {
+            background-color: var(--accent-red);
+            color: white;
+            font-size: 10px;
+            padding: 2px 8px;
+            border-radius: 20px;
+            margin-left: 8px;
+        }
+        .detox-rule {
+            background: rgba(239, 68, 68, 0.1);
+            border-left: 3px solid var(--accent-red);
+            padding: 10px;
+            margin-bottom: 12px;
+            border-radius: 8px;
+        }
+        .how-btn {
+            background: rgba(59,130,246,0.15);
+            border: 1px solid var(--accent-blue);
+            border-radius: 20px;
+            color: var(--accent-blue);
+            font-size: 10px;
+            padding: 2px 8px;
+            margin-left: 8px;
+            cursor: pointer;
+            transition: 0.1s;
+        }
+        .how-btn:hover {
+            background: var(--accent-blue);
+            color: white;
+        }
+        .detail-text {
+            margin-top: 8px;
+            padding: 10px;
+            background: rgba(15,23,42,0.6);
+            border-radius: 12px;
+            font-size: 12px;
+            line-height: 1.4;
+            color: #cbd5e1;
+            border-left: 2px solid var(--accent-purple);
+        }
+        .exercise-item {
+            margin-bottom: 12px;
+            border-bottom: 1px solid rgba(51,65,85,0.5);
+            padding-bottom: 10px;
+        }
+        .exercise-title {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 6px;
+            font-weight: 600;
+        }
+        .flex-between { display: flex; justify-content: space-between; align-items: center; }
+        .calendar {
+            background: var(--bg-primary);
+            border-radius: 16px;
+            padding: 12px;
+            margin-bottom: 20px;
+        }
+        .calendar-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 12px;
+        }
+        .calendar-header button {
+            background: var(--bg-secondary);
+            border: 1px solid var(--border-color);
+            color: var(--text-main);
+            padding: 4px 12px;
+            border-radius: 20px;
+            cursor: pointer;
+        }
+        .calendar-weekdays {
+            display: grid;
+            grid-template-columns: repeat(7, 1fr);
+            text-align: center;
+            font-size: 11px;
+            color: var(--text-muted);
+            margin-bottom: 8px;
+        }
+        .calendar-days {
+            display: grid;
+            grid-template-columns: repeat(7, 1fr);
+            gap: 4px;
+        }
+        .calendar-day {
+            text-align: center;
+            padding: 6px 2px;
+            font-size: 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            position: relative;
+        }
+        .calendar-day.empty { background: none; cursor: default; }
+        .calendar-day.has-relapse {
+            background: rgba(239,68,68,0.2);
+            border: 1px solid var(--accent-red);
+        }
+        .calendar-day.today {
+            border: 1px solid var(--accent-blue);
+        }
+        .relapse-dot {
+            width: 5px;
+            height: 5px;
+            background: var(--accent-red);
+            border-radius: 50%;
+            position: absolute;
+            bottom: 2px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        /* ========== НОВЫЙ ДИЗАЙН SOS-МОДАЛА ========== */
+        #sos-modal {
+            --sos-primary: #6366f1;
+            --sos-primary-dark: #4f46e5;
+            --sos-accent: #f59e0b;
+            --sos-bg: rgba(15, 23, 42, 0.85);
+            --sos-card-bg: rgba(255, 255, 255, 0.98);
+            --sos-step-border: #e2e8f0;
+            --sos-tag-bg: #f1f5f9;
+            --sos-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+        }
+
+        @media (prefers-color-scheme: dark) {
+            #sos-modal {
+                --sos-card-bg: #1e293b;
+                --sos-step-border: #334155;
+                --sos-tag-bg: #0f172a;
+                --sos-text: #f1f5f9;
+                --sos-text-light: #cbd5e1;
+            }
+        }
+
+        #sos-modal.modal {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: var(--sos-bg);
+            backdrop-filter: blur(8px);
+            z-index: 2000;
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity 0.2s ease, visibility 0.2s;
+        }
+
+        #sos-modal.modal.show {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        #sos-modal .modal-content {
+            background: var(--sos-card-bg);
+            border-radius: 2rem;
+            max-width: 560px;
+            width: 90%;
+            margin: 1rem;
+            padding: 1.5rem;
+            box-shadow: var(--sos-shadow);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            transition: transform 0.2s ease;
+            transform: scale(0.95);
+        }
+
+        #sos-modal.modal.show .modal-content {
+            transform: scale(1);
+        }
+
+        #sos-modal .sos-header {
+            text-align: center;
+            margin-bottom: 1.5rem;
+        }
+
+        #sos-modal .sos-title {
+            font-size: 1.8rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, #ef4444, #f59e0b);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+            letter-spacing: -0.3px;
+        }
+
+        #sos-modal .sos-subtitle {
+            font-size: 0.9rem;
+            color: var(--sos-text-light, #64748b);
+            margin-top: 0.5rem;
+            line-height: 1.4;
+        }
+
+        #sos-modal .sos-step {
+            background: rgba(99, 102, 241, 0.04);
+            border-left: 4px solid var(--sos-primary);
+            border-radius: 1rem;
+            padding: 1rem 1.2rem;
+            margin-bottom: 1.2rem;
+            transition: all 0.2s;
+        }
+
+        #sos-modal .sos-step h4 {
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin: 0 0 0.5rem 0;
+            color: var(--sos-text, #0f172a);
+            display: flex;
+            align-items: center;
+            gap: 0.4rem;
+        }
+
+        #sos-modal .sos-step ul {
+            margin: 0;
+            padding-left: 1.2rem;
+        }
+
+        #sos-modal .sos-step li {
+            margin: 0.4rem 0;
+            color: var(--sos-text-light, #334155);
+            line-height: 1.4;
+        }
+
+        #sos-modal .sos-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.6rem;
+            margin-top: 0.6rem;
+        }
+
+        #sos-modal .sos-tag {
+            background: var(--sos-tag-bg);
+            padding: 0.3rem 0.9rem;
+            border-radius: 2rem;
+            font-size: 0.8rem;
+            font-weight: 500;
+            color: var(--sos-primary);
+            border: 1px solid rgba(99, 102, 241, 0.2);
+        }
+
+        #sos-modal .btn-action {
+            display: block;
+            width: 100%;
+            padding: 0.9rem;
+            border: none;
+            border-radius: 2rem;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            text-align: center;
+            text-decoration: none;
+        }
+
+        #sos-modal .btn-sos-primary {
+            background: linear-gradient(105deg, var(--sos-primary), var(--sos-primary-dark));
+            color: white;
+            box-shadow: 0 4px 12px rgba(99, 102, 241, 0.3);
+        }
+
+        #sos-modal .btn-sos-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(99, 102, 241, 0.4);
+        }
+
+        #sos-modal .btn-secondary {
+            background: transparent;
+            border: 1px solid var(--sos-step-border);
+            color: var(--sos-text-light, #475569);
+        }
+
+        #sos-modal .btn-secondary:hover {
+            background: rgba(99, 102, 241, 0.08);
+            border-color: var(--sos-primary);
+        }
+
+        /* Стили для протокола БАДов с группировкой */
+        .supplement-time-group {
+            margin-bottom: 16px;
+        }
+        .supplement-time-title {
+            font-size: 12px;
+            font-weight: 700;
+            color: var(--accent-amber);
+            background: rgba(245, 158, 11, 0.1);
+            padding: 4px 8px;
+            border-radius: 12px;
+            display: inline-block;
+            margin-bottom: 8px;
+        }
+        .supplement-item {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 10px 0;
+            border-bottom: 1px solid var(--border-color);
+        }
+        .supplement-info {
+            flex: 1;
+        }
+        .supplement-name {
+            font-weight: 600;
+            font-size: 14px;
+        }
+        .supplement-details {
+            font-size: 11px;
+            color: var(--text-muted);
+        }
+        .supplement-checkbox {
+            transform: scale(1.2);
+            margin-left: 12px;
+            accent-color: var(--accent-green);
+            cursor: pointer;
+        }
+        .protocol-date {
+            font-size: 12px;
+            color: var(--accent-amber);
+            margin-bottom: 12px;
+            text-align: right;
+        }
+        
+        /* Улучшенный дизайн полей для добавления БАДов */
+        .supplement-add-panel {
+            margin-top: 16px;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            background: rgba(15, 23, 42, 0.4);
+            border-radius: 16px;
+            padding: 12px;
+        }
+        .supplement-add-field {
+            background: var(--bg-primary);
+            border: 1px solid var(--border-color);
+            border-radius: 28px;
+            color: var(--text-main);
+            padding: 12px 16px;
+            font-size: 14px;
+            outline: none;
+            transition: all 0.2s;
+            -webkit-appearance: none;
+        }
+        .supplement-add-field:focus {
+            border-color: var(--accent-purple);
+            box-shadow: 0 0 0 2px rgba(168, 85, 247, 0.2);
+        }
+        .supplement-add-field::placeholder {
+            color: var(--text-muted);
+            font-size: 13px;
+        }
+        .btn-add-supplement {
+            background: linear-gradient(105deg, var(--accent-purple), #7c3aed);
+            border: none;
+            border-radius: 28px;
+            padding: 12px;
+            font-weight: 600;
+            font-size: 14px;
+            color: white;
+            cursor: pointer;
+            transition: all 0.2s;
+            margin-top: 4px;
+        }
+        .btn-add-supplement:hover {
+            transform: translateY(-1px);
+            box-shadow: 0 4px 12px rgba(168, 85, 247, 0.3);
+        }
+        .supplement-add-row {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="sticky-header-wrapper">
+    <div class="container" style="display: flex; justify-content: center;">
+        <div class="header-dashboard">
+            <div class="dual-charts-box">
+                <div class="progress-container">
+                    <svg class="progress-svg"><defs><linearGradient id="gradient-global" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#3b82f6"/><stop offset="100%" stop-color="#a855f7"/></linearGradient></defs>
+                    <circle class="progress-bg" cx="30" cy="30" r="24"></circle>
+                    <circle id="global-progress-circle" class="progress-bar-global" cx="30" cy="30" r="24" stroke-dasharray="150.8" stroke-dashoffset="150.8"></circle></svg>
+                    <div id="global-days-label" class="progress-text">0<span>общая</span></div>
+                </div>
+                <div class="progress-container">
+                    <svg class="progress-svg"><defs><linearGradient id="gradient-milestone" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#10b981"/><stop offset="100%" stop-color="#f59e0b"/></linearGradient></defs>
+                    <circle class="progress-bg" cx="30" cy="30" r="24"></circle>
+                    <circle id="milestone-progress-circle" class="progress-bar-milestone" cx="30" cy="30" r="24" stroke-dasharray="150.8" stroke-dashoffset="150.8"></circle></svg>
+                    <div id="milestone-days-label" class="progress-text">0<span>этап</span></div>
+                </div>
+            </div>
+            <div class="stats-info">
+                <h2 id="rank-title">Рядовой</h2>
+                <div id="live-timer-clock" class="live-timer">00д:00ч:00м</div>
+                <div class="target-config-inline">
+                    <span>Цель:</span><input type="number" id="global-target-input" value="180" onchange="changeGlobalTarget(this.value)"><span>дн.</span>
+                    <span id="milestone-rank-badge" class="badge-rank">След. звание</span>
+                </div>
+                <div style="display: flex; gap: 4px; margin-top: 3px; flex-wrap: wrap;">
+                    <button class="btn-relapse-trigger" onclick="openRelapseModal()">⚠️ Я сорвался</button>
+                </div>
+                <div style="margin-top: 3px; display: flex; gap: 4px;">
+                    <input type="date" id="start-date-picker" class="inline-date" style="font-size: 9px;">
+                    <input type="time" id="start-time-picker" class="inline-time" style="font-size: 9px;" step="1">
+                </div>
+            </div>
+            <button class="btn-sos-circle" onclick="openSos()">SOS</button>
+        </div>
+    </div>
+</div>
+
+<div class="container content-body">
+    <!-- HOME -->
+    <div id="tab-today" class="tab-content active">
+        <div class="card">
+            <div class="card-title"><span>🔥 Фокус дня</span></div>
+            <div class="motivation-placeholder" id="motivation-image-container">
+                <img id="motivation-img" src="" alt="Мотивация" style="max-width:100%; border-radius:12px;">
+                <button class="refresh-btn" id="refresh-motivation-btn">🔄 Обновить</button>
+            </div>
+            <div id="day-quote" class="quote-box">«Между стимулом и реакцией есть промежуток. В нем лежит наша свобода».</div>
+        </div>
+        <div class="card"><div class="card-title">📢 Люди, прошедшие этот путь</div><div id="people-experience-box" class="quote-box" style="margin-bottom:0;">Загрузка...</div></div>
+        
+        <div class="card" id="urge-tools-card">
+            <div class="card-title flex-between">
+                <span>🚨 Что делать при тяге</span>
+                <button class="refresh-btn" id="refresh-urge-btn">🔄 Обновить</button>
+            </div>
+            <div id="daily-urge-exercise"></div>
+        </div>
+        <div class="card" id="neuro-tools-card">
+            <div class="card-title flex-between">
+                <span>🧠 Нейропластичность: упражнение</span>
+                <button class="refresh-btn" id="refresh-neuro-btn">🔄 Обновить</button>
+            </div>
+            <div id="daily-neuro-exercise"></div>
+        </div>
+        <button id="toggle-plan-btn" class="btn-action" style="margin-bottom:16px; background:rgba(59,130,246,0.2);" onclick="toggleDailyPlan()">📅 Показать план дня</button>
+        <div id="daily-plan-content" class="hidden">
+            <div class="card"><div class="card-title"><span>📅 Твой план на день <span id="current-day-badge" style="color:var(--accent-blue)"></span></span></div><div id="daily-phase-badge">Загрузка фазы...</div>
+            <div class="plan-block"><div class="plan-block-header">☀️ Утренний протокол</div><ul class="plan-list" id="morning-protocol-list"></ul></div>
+            <div class="plan-block"><div class="plan-block-header">🌅 Утро</div><ul class="plan-list" id="plan-utro-list"></ul></div>
+            <div class="plan-block"><div class="plan-block-header">☀️ День</div><ul class="plan-list" id="plan-den-list"></ul></div>
+            <div class="plan-block"><div class="plan-block-header">🌙 Вечер</div><ul class="plan-list" id="plan-vecher-list"></ul></div>
+            <div class="quote-box" id="plan-quote-text" style="margin-top:20px;"></div></div>
+            <div class="card" style="display:none;"><div class="card-title">💊 Протокол БАДов</div><div id="active-nutrients-list"></div></div>
+        </div>
+        
+        <!-- ПРОТОКОЛ БАДОВ (перемещён ниже плана дня) -->
+        <div class="card" id="supplement-protocol-card">
+            <div class="card-title flex-between">
+                <span>💊 Протокол БАДов на сегодня</span>
+                <button class="refresh-btn" id="refresh-supplements-btn" onclick="renderSupplementProtocol()">🔄 Обновить</button>
+            </div>
+            <div id="supplement-protocol-container">
+                <div class="protocol-date" id="supplement-protocol-date"></div>
+                <div id="supplement-list"></div>
+            </div>
+        </div>
+        
+        <div class="card">
+            <div class="card-title"><span>📝 Вечерний КПТ-дневник и аудит</span></div>
+            <div class="slider-group">
+                <label><span>Качество сна</span><span id="val-sleep">7</span></label>
+                <input type="range" min="1" max="10" value="7" class="slider-input" id="slide-sleep" oninput="updateSliderVal('sleep')">
+            </div>
+            <div class="slider-group">
+                <label><span>Общее настроение</span><span id="val-mood">7</span></label>
+                <input type="range" min="1" max="10" value="7" class="slider-input" id="slide-mood" oninput="updateSliderVal('mood')">
+            </div>
+            <div class="slider-group">
+                <label><span>Уровень тяги</span><span id="val-urge">2</span></label>
+                <input type="range" min="1" max="10" value="2" class="slider-input" id="slide-urge" oninput="updateSliderVal('urge')">
+            </div>
+            <div class="slider-group">
+                <label><span>Физическая энергия</span><span id="val-energy">7</span></label>
+                <input type="range" min="1" max="10" value="7" class="slider-input" id="slide-energy" oninput="updateSliderVal('energy')">
+            </div>
+            <div class="slider-group">
+                <label><span>Уровень осознанности</span><span id="val-mind">7</span></label>
+                <input type="range" min="1" max="10" value="7" class="slider-input" id="slide-mind" oninput="updateSliderVal('mind')">
+            </div>
+            <div style="margin-bottom:12px;">
+                <label style="font-size:13px; display:block; margin-bottom:4px;">Заметки, триггеры и опровержение рационализаций:</label>
+                <textarea id="diary-triggers" class="text-input" rows="3" placeholder="Что сегодня пыталось пошатнуть систему? Запиши объективный ответ..."></textarea>
+            </div>
+            <button class="btn-action btn-primary" onclick="saveDiary()">Зафиксировать метрики дня</button>
+        </div>
+    </div>
+
+    <!-- HELP YOURSELF -->
+    <div id="tab-help-yourself" class="tab-content">
+        <div class="sub-tabs-container"><div class="sub-tabs">
+            <button class="sub-tab-btn active" onclick="switchSubTab('stories')">Истории</button>
+            <button class="sub-tab-btn" onclick="switchSubTab('hacks')">Лайфхаки</button>
+            <button class="sub-tab-btn" onclick="switchSubTab('triggers')">Триггеры</button>
+            <button class="sub-tab-btn" onclick="switchSubTab('reasons')">Reasons Why</button>
+            <button class="sub-tab-btn" onclick="switchSubTab('dopamine')">Дофамин-детокс</button>
+            <button class="sub-tab-btn" onclick="switchSubTab('knowledge')">📚 База знаний</button>
+        </div></div>
+        <div id="panel-sub-stories" class="sub-panel active"><div class="card"><div class="card-title"><span>📖 Истории</span><button class="btn-breathe-action" style="padding:4px 12px; font-size:11px;" onclick="renderRandomStories()">Обновить 🔄</button></div><div id="stories-list" class="multi-entry-list"></div></div></div>
+        <div id="panel-sub-hacks" class="sub-panel"><div class="card"><div class="card-title"><span>🧠 Лайфхаки</span><button class="btn-breathe-action" style="padding:4px 12px; font-size:11px;" onclick="renderRandomHacks()">Обновить 🔄</button></div><div id="hacks-list" class="multi-entry-list"></div></div></div>
+        <div id="panel-sub-triggers" class="sub-panel"><div class="card"><div class="card-title"><span>⚠️ Триггеры</span><button class="btn-breathe-action" style="padding:4px 12px; font-size:11px;" onclick="renderRandomTriggers()">Обновить 🔄</button></div><div id="triggers-list" class="multi-entry-list"></div></div></div>
+        <div id="panel-sub-reasons" class="sub-panel"><div class="card"><div class="card-title"><span>🎯 Причины</span><button class="btn-breathe-action" style="padding:4px 12px; font-size:11px;" onclick="renderRandomReasons()">Обновить 🔄</button></div><div id="reasons-list" class="multi-entry-list"></div></div></div>
+        <div id="panel-sub-dopamine" class="sub-panel">
+            <div class="card">
+                <div class="card-title">🔥 Жесткий Дофаминовый Детокс <span class="badge-danger">максимальная перезагрузка</span></div>
+                <div class="quote-box">Суть: Временное лишение всех искусственных дофаминовых стимулов для восстановления чувствительности D2-рецепторов. Рекомендуемая длительность: 24–72 часа. После детокса мир становится ярче, а тяга к порно значительно ослабевает.</div>
+                <div class="detox-rule"><strong>🔴 1. Полный отказ от цифровых стимулов</strong><br>❌ Социальные сети (Instagram, TikTok, Telegram-каналы, YouTube Shorts)<br>❌ Видеоигры, стримы, Twitch<br>❌ Сериалы, фильмы, аниме (кроме образовательного контента по необходимости)<br>❌ Музыка (особенно энергичная — минимально можно фоновую классику/природные звуки до 30 мин)<br>❌ Новостные ленты, форумы, бесцельный серфинг</div>
+                <div class="detox-rule"><strong>🔴 2. Контроль физического окружения</strong><br>❌ Фастфуд, сладкое, мучное, кофеин, алкоголь, никотин — полный запрет<br>✅ Только чистая вода, некрепкий травяной чай, простая пища (овощи, крупы, яйца, рыба/курица)<br>❌ Никаких снеков и перекусов между основными приёмами пищи</div>
+                <div class="detox-rule"><strong>🔴 3. Поведенческие ограничения</strong><br>❌ Никакого порно, мастурбации, флирта в переписке, просмотра эротики<br>❌ Не лежать без дела в телефоне или перед экраном<br>❌ Исключить импульсивные покупки и трекинг доставок (дофамин от ожидания посылки)</div>
+                <div class="detox-rule"><strong>🟢 4. Разрешённые и рекомендуемые активности</strong><br>✅ Прогулки на природе (минимум 1-2 часа в день)<br>✅ Чтение бумажных книг (нон-фикшн, философия, психология)<br>✅ Ведение дневника: «Что я чувствую без привычных стимулов?»<br>✅ Медитация (20-30 минут) и дыхательные практики<br>✅ Физическая нагрузка (длительные прогулки, бег, приседания без музыки)<br>✅ Рутинная работа по дому (уборка, мытьё посуды, ремонт) — намеренно скучная деятельность<br>✅ Реальное общение лицом к лицу (без телефонов в руках)</div>
+                <div class="detox-rule"><strong>🟢 5. Выход из детокса (первый день после)</strong><br>➕ Возвращай по одному стимулу в день (например, только музыка, но не соцсети)<br>➕ Отслеживай уровень тяги к порно — если усиливается, убери самый сильный триггер<br>➕ Закрепи новые привычки (прогулки, чтение) — они теперь твоя защита</div>
+                <div class="quote-box" style="margin-top:10px;">⚡ «Дофаминовый детокс — не наказание, а инструмент. Чем жёстче правила, тем быстрее мозг перезагружается. 24 часов достаточно для заметного эффекта, 72 часа — глубокая перестройка.»</div>
+            </div>
+        </div>
+        <div id="panel-sub-knowledge" class="sub-panel">
+            <div class="card">
+                <div class="card-title">📚 База знаний</div>
+                <div class="knowledge-category" data-cat="stories"><div class="knowledge-header" onclick="toggleCategory('stories')"><span>📖 Истории <span class="badge-count" id="stories-count">0</span></span><span class="collapse-icon">▼</span></div><div class="knowledge-body" id="stories-body"><div id="knowledge-stories-list"></div><div class="add-item-row"><input type="text" id="new-story-text" placeholder="Новая история..."><button class="btn-breathe-action" onclick="addKnowledgeItem('stories')">➕</button></div></div></div>
+                <div class="knowledge-category" data-cat="hacks"><div class="knowledge-header" onclick="toggleCategory('hacks')"><span>🧠 Лайфхаки <span class="badge-count" id="hacks-count">0</span></span><span class="collapse-icon">▼</span></div><div class="knowledge-body" id="hacks-body"><div id="knowledge-hacks-list"></div><div class="add-item-row"><input type="text" id="new-hack-text" placeholder="Новый лайфхак..."><button class="btn-breathe-action" onclick="addKnowledgeItem('hacks')">➕</button></div></div></div>
+                <div class="knowledge-category" data-cat="triggers"><div class="knowledge-header" onclick="toggleCategory('triggers')"><span>⚠️ Триггеры <span class="badge-count" id="triggers-count">0</span></span><span class="collapse-icon">▼</span></div><div class="knowledge-body" id="triggers-body"><div id="knowledge-triggers-list"></div><div class="add-item-row"><input type="text" id="new-trigger-text" placeholder="Новый триггер..."><button class="btn-breathe-action" onclick="addKnowledgeItem('triggers')">➕</button></div></div></div>
+                <div class="knowledge-category" data-cat="reasons"><div class="knowledge-header" onclick="toggleCategory('reasons')"><span>🔥 Reasons Why <span class="badge-count" id="reasons-count">0</span></span><span class="collapse-icon">▼</span></div><div class="knowledge-body" id="reasons-body"><div id="knowledge-reasons-list"></div><div class="add-item-row"><input type="text" id="new-reason-text" placeholder="Новая причина..."><button class="btn-breathe-action" onclick="addKnowledgeItem('reasons')">➕</button></div></div></div>
+                <!-- НОВАЯ КАТЕГОРИЯ: БАДы с улучшенным дизайном полей ввода -->
+                <div class="knowledge-category" data-cat="supplements"><div class="knowledge-header" onclick="toggleCategory('supplements')"><span>💊 БАДы <span class="badge-count" id="supplements-count">0</span></span><span class="collapse-icon">▼</span></div><div class="knowledge-body" id="supplements-body"><div id="knowledge-supplements-list"></div>
+                    <div class="supplement-add-panel">
+                        <div class="supplement-add-row">
+                            <input type="text" id="new-supp-name" class="supplement-add-field" placeholder="💊 Название (напр. L-Тирозин)">
+                        </div>
+                        <div class="supplement-add-row">
+                            <input type="text" id="new-supp-dose" class="supplement-add-field" placeholder="⚖️ Дозировка (напр. 500 мг)">
+                        </div>
+                        <div class="supplement-add-row">
+                            <input type="text" id="new-supp-time" class="supplement-add-field" placeholder="⏰ Время приема (напр. Утром натощак)">
+                        </div>
+                        <button class="btn-add-supplement" onclick="addSupplementItem()">➕ Добавить БАД</button>
+                    </div>
+                </div></div>
+                <div class="resources-block"><div class="card-title" style="font-size:13px;">🔗 Ресурсы</div><div class="multi-entry-item"><a href="https://nofap.com" target="_blank">NoFap.com</a> — Сообщество, форум, истории</div><div class="multi-entry-item"><a href="https://yourbrainonporn.com" target="_blank">YourBrainOnPorn.com</a> — Нейронаука PIED</div><div class="multi-entry-item"><a href="https://saa-recovery.org" target="_blank">SAA</a> — Группы 12-шагов</div><div class="multi-entry-item">📘 "Ваш мозг в порно" — Гэри Уилсон</div><div class="multi-entry-item">📘 "Атомные привычки" — Джеймс Клир</div><div class="multi-entry-item">📘 "Дары несовершенства" — Брене Браун</div><div class="multi-entry-item">📘 "Самосострадание" — Кристин Нефф</div></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- JUST BREATHE -->
+    <div id="tab-just-breathe" class="tab-content">
+        <div class="card" style="text-align: center; margin-bottom:16px;">
+            <div class="card-title" style="justify-content: center;">🧘‍♂️ Нейро-перезагрузка (Медитация)</div>
+            <span style="font-size:11px; color:var(--accent-blue); background:rgba(59, 130, 246, 0.1); padding:4px 10px; border-radius:12px; display:inline-block; margin-bottom:12px; font-weight:600;">🧬 Биты Альфа-Тета (6 Гц)</span>
+            <div style="display: flex; justify-content: center; gap: 6px; margin-bottom: 14px; flex-wrap:wrap;">
+                <button class="btn-preset-pill active" id="med-p-5" onclick="setMedTime(5, this)">5 мин</button>
+                <button class="btn-preset-pill" id="med-p-10" onclick="setMedTime(10, this)">10 мин</button>
+                <button class="btn-preset-pill" id="med-p-15" onclick="setMedTime(15, this)">15 мин</button>
+                <button class="btn-preset-pill" id="med-p-20" onclick="setMedTime(20, this)">20 мин</button>
+                <button class="btn-preset-pill" id="med-p-30" onclick="setMedTime(30, this)">30 мин</button>
+            </div>
+            <div id="med-main-clock" style="font-size: 36px; font-weight: 800; font-family: monospace; color: var(--accent-purple); margin: 8px 0;">05:00</div>
+            <button id="med-main-btn" class="btn-action btn-primary" style="background:var(--accent-purple); width: 80%; margin: 0 auto; display:block;" onclick="toggleMeditation()">Начать медитацию</button>
+        </div>
+        <div class="breathe-grid">
+            <div class="breathe-card" id="card-478"><div class="breathe-title">Антистресс 4-7-8</div><div class="breathe-visual"><div class="breathe-ring-outer" id="ring-outer-478"></div><div class="breathe-ring-fill" id="ring-fill-478"><span class="breathe-state" id="state-text-478">Готов</span></div></div><select class="breathe-select" id="time-select-478"><option value="38">38 сек</option><option value="76">76 сек</option><option value="114">2 мин</option><option value="190">3 мин</option><option value="285">5 мин</option></select><div class="breathe-clock" id="clock-478">01:16</div><button class="breathe-btn" id="btn-breathe-478" onclick="startBreathingPractice('478', '478')">Старт</button></div>
+            <div class="breathe-card" id="card-box"><div class="breathe-title">Квадратное</div><div class="breathe-visual"><div class="breathe-ring-outer" id="ring-outer-box"></div><div class="breathe-ring-fill" id="ring-fill-box"><span class="breathe-state" id="state-text-box">Готов</span></div></div><select class="breathe-select" id="time-select-box"><option value="32">32 сек</option><option value="64">1 мин</option><option value="128">2 мин</option><option value="192">3 мин</option><option value="320">5 мин</option></select><div class="breathe-clock" id="clock-box">01:04</div><button class="breathe-btn" id="btn-breathe-box" onclick="startBreathingPractice('box', 'box')">Старт</button></div>
+            <div class="breathe-card" id="card-sigh"><div class="breathe-title">Физ. вздох</div><div class="breathe-visual"><div class="breathe-ring-outer" id="ring-outer-sigh"></div><div class="breathe-ring-fill" id="ring-fill-sigh"><span class="breathe-state" id="state-text-sigh">Готов</span></div></div><select class="breathe-select" id="time-select-sigh"><option value="30">30 сек</option><option value="60">1 мин</option><option value="120">2 мин</option><option value="180">3 мин</option></select><div class="breathe-clock" id="clock-sigh">00:30</div><button class="breathe-btn" id="btn-breathe-sigh" onclick="startBreathingPractice('sigh', 'sigh')">Старт</button></div>
+            <div class="breathe-card" id="card-music">
+                <div class="breathe-title">🎵 Перепрошивка мозга</div>
+                <div class="breathe-visual">
+                    <div class="breathe-ring-outer" id="ring-outer-music"></div>
+                    <div class="breathe-ring-fill" id="ring-fill-music">
+                        <span class="breathe-state" id="state-text-music">Готов</span>
+                    </div>
+                </div>
+                <select class="breathe-select" id="time-select-music">
+                    <option value="300">5 мин</option>
+                    <option value="600">10 мин</option>
+                    <option value="900">15 мин</option>
+                    <option value="1200">20 мин</option>
+                </select>
+                <div class="breathe-clock" id="clock-music">05:00</div>
+                <button class="breathe-btn" id="btn-breathe-music" onclick="toggleMusicTherapy()">Старт</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ИИ ПСИХОЛОГ -->
+    <div id="tab-ai-therapist" class="tab-content">
+        <div class="therapist-wrapper">
+            <div class="therapist-chat-area">
+                <div class="therapist-header"><div class="therapist-avatar">🤖</div><div><div class="therapist-name">ИИ-Психотерапевт</div><div class="therapist-status">онлайн, CBT</div></div></div>
+                <div class="chat-messages" id="chat-messages-box"><div class="message bot"><div class="message-avatar">🤖</div><div class="message-bubble">Привет. Я здесь, чтобы поддержать тебя на пути к свободе. Расскажи, что у тебя на душе. (Я помню предыдущие разговоры)</div></div></div>
+                <div class="chat-input-row"><input type="text" id="chat-user-input" placeholder="Напишите, что чувствуете..." onkeydown="if(event.key==='Enter') sendChatMessage()"><button class="chat-send-btn" onclick="sendChatMessage()">→</button></div>
+            </div>
+            <div class="history-sidebar">
+                <div class="history-title">📜 История бесед <button class="history-clear" onclick="clearChatHistory()">Очистить</button></div>
+                <div id="chat-history-list"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ИСТОРИЯ СРЫВОВ + КАЛЕНДАРЬ -->
+    <div id="tab-relapse-history" class="tab-content">
+        <div class="card">
+            <div class="card-title">📋 История срывов</div>
+            <div id="relapse-calendar" class="calendar"></div>
+            <div id="relapse-history-list"></div>
+            <button class="btn-action btn-secondary" style="margin-top: 12px;" onclick="clearRelapseHistory()">Очистить историю</button>
+        </div>
+    </div>
+
+    <div id="tab-settings" class="tab-content"><div class="card"><div class="card-title">⚙️ Настройки</div><button class="btn-action btn-secondary" onclick="requestNotificationPermission()">🔔 Разрешить уведомления</button></div></div>
+
+    <div class="nav-tabs">
+        <button class="tab-btn active" onclick="switchTab('today', this)">Home</button>
+        <button class="tab-btn" onclick="switchTab('help-yourself', this)">Help yourself</button>
+        <button class="tab-btn" onclick="switchTab('just-breathe', this)">Just Breathe</button>
+        <button class="tab-btn" onclick="switchTab('ai-therapist', this)">ИИ Психолог</button>
+        <button class="tab-btn" onclick="switchTab('relapse-history', this)">История</button>
+        <button class="tab-btn" onclick="switchTab('settings', this)">Настройки</button>
+    </div>
+</div>
+
+<!-- Модальное окно для регистрации срыва -->
+<div id="relapse-modal" class="modal">
+    <div class="modal-content">
+        <h3>⚠️ Регистрация срыва</h3>
+        <input type="text" id="relapse-trigger" class="text-input" placeholder="Триггер (что вызвало желание?)" style="margin-bottom: 12px;">
+        <textarea id="relapse-prevention" class="text-input" rows="3" placeholder="Как я буду избегать этого в будущем?"></textarea>
+        <div style="display:flex; gap:10px; margin-top:15px;">
+            <button class="btn-action" onclick="closeRelapseModal()">Отмена</button>
+            <button class="btn-action btn-primary" onclick="confirmRelapseWithData()">Зафиксировать</button>
+        </div>
+    </div>
+</div>
+
+<!-- SOS-МОДАЛ (обновлённый дизайн) -->
+<div id="sos-modal" class="modal">
+    <div class="modal-content sos-content">
+        <div class="sos-header">
+            <div class="sos-title">🚨 Экстренная помощь</div>
+            <div class="sos-subtitle">Тяга — это просто нейрохимическая волна. Это не твои мысли. Она достигнет пика и спадёт через 10-15 минут, если её не кормить.</div>
+        </div>
+
+        <div class="sos-step">
+            <h4>🧊 1. Охлади систему (Физиология)</h4>
+            <ul>
+                <li>Встань и умой лицо ледяной водой. Ещё лучше — подержи запястья под холодной водой 30 секунд. Холод сбивает панику и переключает нервную систему.</li>
+            </ul>
+        </div>
+
+        <div class="sos-step">
+            <h4>🧠 2. Заземление 5-4-3-2-1</h4>
+            <div class="sos-subtitle" style="margin-bottom: 8px;">Оторвись от экрана и назови вслух:</div>
+            <div class="sos-tags">
+                <span class="sos-tag">5 вещей, которые видишь</span>
+                <span class="sos-tag">4 звука вокруг</span>
+                <span class="sos-tag">3 ощущения в теле</span>
+                <span class="sos-tag">2 запаха</span>
+            </div>
+        </div>
+
+        <div class="sos-step" style="border-left-color: var(--accent-amber, #f59e0b);">
+            <h4>⚡ 3. Алгоритм ТОСТ</h4>
+            <ul>
+                <li><b>Т</b>ело: Расправь плечи, сделай глубокий вдох.</li>
+                <li><b>О</b>бстановка: Физически уйди из комнаты/места, где ты сейчас.</li>
+                <li><b>С</b>вязь: Напиши бадди или в ИИ-Психолог прямо сейчас.</li>
+                <li><b>Т</b>рата: Сделай 20 приседаний или отжиманий. Сожги выделившийся адреналин.</li>
+            </ul>
+        </div>
+
+        <div style="display: flex; flex-direction: column; gap: 8px; margin-top: 20px;">
+            <button class="btn-action btn-sos-primary" onclick="goToBreatheFromSos()">🧘‍♂️ Сбить дыхание (Перейти к практике)</button>
+            <button class="btn-action btn-secondary" onclick="closeSos()">🛡️ Я вернул контроль, закрыть</button>
+        </div>
+    </div>
+</div>
+
+<script>
+    // ---------- ПОЛНЫЕ БАЗЫ ДАННЫХ (19 историй, 31 лайфхак, 35 триггеров, 44 причины) ----------
+    const rawStories = [
+        "«Антидепрессанты не помогали. Reboot помог.» 180 дней, 29 лет. Три года на антидепрессантах, два психолога, диагноз «клиническая депрессия». Никто не спросил о порно. На 45-й день фоновый серый шум стал тише. На 90-й день отказался от антидепрессантов (по согласованию с врачом). На 180-й день выбежал на пробежку и поймал себя на том, что ему ХОРОШО без причины. «Никто не спросил меня о порно. Правильный вопрос изменил всё.»",
+        "«Тревога исчезла как туман» 120 дней, 33 года. Жил с постоянной фоновой тревогой 10 лет, думал — это просто характер. Боялся телефонных звонков, встреч, незнакомых людей. К 60-му дню тревога стала приходить волнами, а не жить постоянно. К 90-му позвонил в службу по работе и не почувствовал страха. К 120-му записался на курсы ораторского мастерства, выступил перед 30 людьми. «Тревога не была моим характером. Это был симптом. Симптомы лечатся.»",
+        "«90 дней и я снова чувствую музыку» 90 дней, 22 года. Перестал чувствовать музыку — раньше трогала до слёз, потом просто звуки. Еда безвкусной, закаты не впечатляли (ангедония). На 90-й день слушал песню, которую не слышал 5 лет, и заплакал от красоты звука. «Мой мозг не был мёртв. Он был заморожен. И начал оттаивать.»",
+        "«Перестал ненавидеть себя» 160 дней, 36 лет. Успешный менеджер, хороший отец снаружи, внутри — полное отвращение к себе. На 30-й день поймал себя на мысли «сегодня был нормальный день». Без ненависти. Расплакался над раковиной. К 160-му дню впервые за 10 лет обнял детей не потому что «надо», а потому что захотел. «Я думал, что плохой отец. Оказалось — я был больной отец. Это лечится.»",
+        "«Жена сказала: «Ты вернулся»» 200 дней, 38 лет. Жена говорила: «Ты как стеклянный. Смотришь сквозь меня». Рассказал правду на 60-й день, она взяла 3 дня подумать, потом сказала: «Я рядом, но только если ты действительно работаешь». На 100-й день она заплакала и сказала: «Ты начинаешь возвращаться». На 200-й день разговаривали 4 часа на кухне, как 12 лет назад. «Ты вернулся — три слова, которые стоили 200 дней работы.»",
+        "«Впервые в жизни по-настоящему слышу людей» 75 дней. Раньше в разговорах думал о своём, пока другой говорил. Людей воспринимал как декорации, особенно женщин — как объекты. На 75-й день коллега рассказывала о проблеме с мамой, и он впервые не думал о себе. Услышал её, ему стало интересно. «Порно превратило меня в зрителя собственной жизни. Reboot вернул меня в неё.»",
+        "«Сын сказал: «Папа, ты другой»» 130 дней, 41 год. Играли в шахматы, сын вдруг остановился и сказал: «Папа, ты другой в последнее время. Ты смотришь на меня, когда я говорю». Мне было стыдно и светло одновременно. «Дети видят всё. Они первые замечают, когда ты уходишь — и когда возвращаешься.»",
+        "«Первое повышение за 6 лет» 150 дней, 32 года. Шесть лет на одной должности. Всегда чувствовал туман в голове, мысли разбегались. На 60-й день туман начал рассеиваться. На 90-й закончил проект, который откладывал 2 года. На 120-й предложил инициативу — её приняли. На 150-й получил повышение. «Я не был посредственным работником. Я был работником с посредственным мозгом. Мозг изменился.»",
+        "«Начал бизнес на 90-й день» 180 дней, 28 лет. Носил идею о своём деле 5 лет. Всегда находились причины: «не время», «надо подготовиться». На 90-й день зарегистрировал ИП. Без долгого обдумывания. Энергия, которую тратил на порно (3-4 часа в день), перенаправилась. На 180-й день бизнес приносит доход. «3-4 часа в день × 180 дней = 540-720 часов. Это целый год рабочего времени. Куда ты тратишь своё?»",
+        "«Перестал прокрастинировать» 60 дней, 23 года. Был королём прокрастинации, дедлайны пропускал, списки задач росли. На 60-й день произошло необъяснимое: открыл задачу, которую откладывал месяц, и просто сделал её. Без усилий, без сопротивления. За один вечер закрыл задачи за 6 недель. «Прокрастинация — это не лень. Это мозг, который ищет более лёгкий дофамин. Убери лёгкий — мозг найдёт удовольствие в работе.»",
+        "«Я смотрю людям в глаза» 45 дней, 19 лет. Никогда не смотрел людям в глаза, особенно девушкам. Взгляд в сторону, в пол. Думал, что это интроверсия. На 45-й день разговаривал с продавщицей и не отвёл взгляд. Она улыбнулась, он улыбнулся. «Мы прячем взгляд, потому что прячем тайну. Уйдёт тайна — уйдёт и стыд.»",
+        "«Впервые подошёл и познакомился» 80 дней, 25 лет. 8 лет хотел подходить к девушкам, не мог. Страх, онемение, ноги ватные. На 80-й день в кафе подошёл к девушке, которая читала книгу, и спросил: «Что читаешь?». Сердце в горле, но она ответила. Разговаривали 40 минут. «Страх не исчез перед тем, как я подошёл. Я подошёл со страхом. Разница — в том, что ты делаешь.»",
+        "«Я стал собой» 365 дней, 30 лет. Раньше был тем, кем нужно быть: для начальника, для друзей, для девушек. Не знал, кто я. У меня не было мнения, я соглашался. За год трезвости что-то вышло наружу. Стал иметь мнение, спорить, отказывать, выбирать. «Год трезвости не дал мне суперсилы. Он вернул мне меня.»",
+        "«7 срывов перед 180 днями» 180 дней, 34 года. Пробовал 7 раз. Самый длинный стрик — 23 дня. Потом срыв, стыд, снова начало. После 7-го срыва серьёзно подумывал бросить. На 8-й раз нашёл партнёра по подотчётности. Каждый раз, когда приходила тяга, писал ему. Даже если не хотел. Особенно если не хотел. «7-я попытка отличалась от предыдущих одним: я перестал делать это в одиночку.»",
+        "«Начал в 45 лет — не поздно» 120 дней, 45 лет. Думал: уже поздно, 30 лет этого, мозг не изменится. Не верил в нейропластичность. В 45 лет начал reboot. К 60 дням жена заметила, что стал «присутствовать». К 90 дням записался в тренажёрный зал — первый раз в жизни. К 120 дням сон нормализовался — 20 лет бессонницы ушли. «Нейропластичность не читала твой паспорт. Она работает в любом возрасте.»",
+        "«Срыв на 87-й день — и всё равно победа» 200 дней, 27 лет. На 87-й день сорвался. Неделя депрессии и стыда. Потом заполнил форму анализа срыва и понял: 87 дней правильных выборов не исчезли от одного неправильного. Начал снова. К 200-му общему дню (с учётом перезапуска) понял: срыв на 87-й день был самым важным уроком. «87 правильных дней не обнулились. Они просто ждали продолжения.»",
+        "«Я рассказал жене правду» 90 дней, 39 лет. 12 лет скрывал. 12 лет лжи через умолчание. На 60-й день reboot сидел напротив неё и рассказал всё. Она молчала долго, потом спросила: «Ты сейчас работаешь над этим?». Он сказал: «Да, 60 дней». Она заплакала, потом сказала: «Хорошо, что ты наконец сказал». «Правда причиняет боль один раз. Тайна причиняет боль каждый день.»",
+        "«Начал в 11 лет. Остановился в 19.» 100 дней, 19 лет. С 11 лет порно случайно. В 19 понял, что не знает, как не смотреть. Это его норма с детства. Reboot был страшен именно этим: не знал, каким будет без порно. На 100-й день говорит: я не стал другим человеком — я стал настоящим собой. Тем, каким мог быть без 8 лет этого паттерна. «Я не стал другим. Я стал собой. Без 8 лет помех.»",
+        "«Университет: из замкнутого в лидера» 150 дней, 21 год. Первые два курса проводил в комнате: учёба, порно, сон, учёба. Никаких друзей, никаких вечеринок. Говорил себе: «Я просто интроверт». На 150-й день reboot стал старостой группы. Потому что однажды на собрании никто ничего не предлагал — и он встал и сказал, что думает. «Я был не интровертом. Я был человеком, прячущимся от жизни. Это разные вещи.»"
+    ];
+    const rawHacks = [
+        "Правило «Первый час без экранов»: первый час после пробуждения абсолютно без телефона и компьютера. Утренний кортизол достигает пика в первый час, экраны в это время усиливают тревогу и снижают дофаминовый порог на весь день. Телефон физически в другой комнате.",
+        "Холодный душ 2-3 мин каждое утро: +250% дофамина, -25% кортизола (данные Стэнфорда). Неудобно только первые 30 секунд, после — эйфория на 2-3 часа.",
+        "Правило «сначала боль»: начинай день с самого неприятного дела (не с телефона, не с кофе). Дофамин выделяется сильнее ПОСЛЕ преодоления сопротивления. Тренировка до работы, холодный душ до завтрака.",
+        "Дофаминовый детокс (1 день в неделю): полный отказ от соцсетей, видео, музыки, игр, вкусной еды. Только природа, ходьба, чтение бумажной книги, разговоры. Восстанавливает базальную чувствительность D2-рецепторов.",
+        "Откладывание награды (техника «подожди»): при каждом желании (кофе, десерт, телефон) подожди 10-20 минут. Префронтальная кора тренируется через регулярное откладывание мелких удовольствий. За 90 дней это измеримо на МРТ.",
+        "Праздновать трудные победы вслух: после преодоления тяги скажи вслух: «Я справился. Это моя победа». Вербальное самоподкрепление активирует те же нейронные пути, что и внешняя похвала.",
+        "Техника «Имя монстра»: когда приходит тяга — скажи вслух или напиши её имя. «Это тяга. Я называю тебя [Скучающий монстр] / [Тревога]». Называние эмоции снижает её интенсивность на 30-40% (исследования UCLA).",
+        "Правило «если..., то...» (реализационное намерение): каждое утро пиши 2-3 конкретных правила: «Если я окажусь один вечером → позвоню Максу». Повышает вероятность правильного действия в момент тяги на 200-300%.",
+        "Сёрфинг на волне с таймером: при тяге поставь таймер на 20 минут, наблюдай тягу как физическое ощущение в теле. Не борись — наблюдай. Каждый пережитый пик без действия уменьшает следующую волну на 10-15%.",
+        "Замена, а не подавление: подготовь список из 5 конкретных действий-замен (20 отжиманий, холодный душ, 5 мин медитации, звонок другу). В момент тяги не думай — делай первый пункт из списка.",
+        "Техника «Пауза 5-4-3-2-1-GO»: как только появился импульс, начни считать 5,4,3,2,1,GO. На «GO» физически встань или сделай движение. У мозга есть 5-секундное окно между импульсом и действием.",
+        "Трение против плохих привычек: удали браузер с телефона, поставь блокировщик с чужим паролем. Увеличение числа шагов до нежелательного действия снижает его вероятность экспоненциально.",
+        "Трение ЗА хорошие привычки: кроссовки — у двери, книга — на подушке, дневник — на столе раскрытый. Снижение числа шагов до желательного действия повышает его вероятность.",
+        "Ритуал «закрытия» рабочего дня: в конце дня запиши 3 завершённых дела и 3 дела на завтра, скажи вслух: «Работа на сегодня завершена». Снимает фоновый стресс (эффект Зейгарник).",
+        "Правило «Никогда не ноль»: в любой день делай минимальную версию каждой практики. 2 минуты медитации, 5 отжиманий — непрерывность важнее интенсивности.",
+        "«Я не делаю» вместо «не могу»: «Я не смотрю порно» (идентичность) вместо «Я не могу смотреть порно» (ограничение). Идентичностный фрейм в 8× сильнее ограничительного.",
+        "Техника «Хорошо, и что дальше?»: при мысли «я неудачник» скажи: «Хорошо. И что дальше?» Напиши следующий шаг. Прерывает руминацию.",
+        "Письмо другу (самосострадание): представь, что лучший друг совершил то же, напиши ему письмо поддержки, затем прими его себе. Снижает кортизол, повышает окситоцин.",
+        "Дистанцирование от мыслей (ACT Defusion): «Я замечаю, что у меня есть мысль о...» вместо «Мне нужно это посмотреть». Снижает эмоциональный заряд мысли на 40-60%.",
+        "Интервью с будущим собой (1 раз в неделю, 10-15 мин): представь себя через год трезвым, проведи интервью, запиши ответы. Повышает самоконтроль в настоящем.",
+        "Поза силы (2 минуты): встань прямо, руки на бёдрах, подними подбородок. Повышает тестостерон на 20%, снижает кортизол на 25% (Гарвард).",
+        "Якорь холодной воды: при тяге держи запястья под холодной водой 30 секунд. Тяга — симпатическое возбуждение, холод переключает в парасимпатику.",
+        "Движение глаз для гашения тревоги (EMDR-лайт): двигай глазами влево-вправо 2-3 мин. Снижает интенсивность навязчивых образов.",
+        "Хаминг (гудение): на выдохе гуди «Ммммм», чувствуя вибрацию в груди. Активирует блуждающий нерв, снижает стресс.",
+        "Публичное обязательство: расскажи о цели хотя бы одному человеку. Публичные обязательства исполняются в 2-3 раза чаще.",
+        "Трекер серий с физическим носителем: рисуй X на бумажном календаре каждый день. Накопленная серия становится реальной ценностью.",
+        "Ролевая модель: в момент тяги спроси: «Что бы сделал [Имя человека, которого уважаешь]?» Переключает с лимбики на ПФК.",
+        "Ежевечерний вопрос о ценностях: «Жил ли я сегодня в соответствии с тем, что для меня важно?» Удерживает ПФК в активном режиме.",
+        "Микро-медитация на закрепление победы: после преодоления тяги остановись на 60 секунд, усиль ощущение удовлетворения. Закрепляет позитивный опыт.",
+        "Вопрос «Что мне нужно на самом деле?»: при тяге найди реальную потребность (отдых, контакт, безопасность) и удовлетвори её.",
+        "Дневник «3 победы + 1 урок»: каждый вечер записывай 3 конкретных победы и 1 урок. Мозг консолидирует это во сне."
+    ];
+    const rawTriggers = [
+        "Одиночество: Чувство изоляции, нехватки связи. Стратегии: позвони другу/родственнику; выйди в людное место; напиши в группу поддержки; запланируй встречу на ближайшие 24 часа.",
+        "Тревога и стресс: Нервозность, перегруженность. Стратегии: физиологический вздох (2 вдоха + длинный выдох, 5 раз); техника 5-4-3-2-1; запиши тревожные мысли; интенсивная нагрузка 15-20 мин; холодный душ.",
+        "Скука: Пустота, отсутствие занятий. Стратегии: список из 10 занятий; 30 отжиманий; позвони кому-нибудь; выйди из комнаты; начни конкретное дело.",
+        "Злость и раздражение: Гнев, несправедливость. Стратегии: интенсивная тренировка или бег; напиши письмо (не отправляй); боксируй подушку; холодный душ; позвони партнёру по подотчётности.",
+        "Грусть и депрессия: Подавленность, отсутствие энергии. Стратегии: не лежи — сделай 1 действие; солнечный свет 10 мин; позвони близкому; 3 благодарности; если >2 недель — к специалисту.",
+        "Стыд: Ощущение «я плохой». Стратегии: помни — стыд питает зависимость; напиши что сказал бы другу; позвони партнёру; заполни форму анализа; прочитай «Дары несовершенства».",
+        "Эйфория и самоуспокоенность: «Я справился, можно расслабиться». Стратегии: самый опасный триггер; перечитай список причин; позвони партнёру; вспомни день 1; удвой практики.",
+        "Один дома / вечером: Самая частая ситуация срыва. Стратегии: заранее планируй вечера; позвони кому-нибудь; уйди из дома; установи вечерний ритуал (книга + чай); телефон в другую комнату.",
+        "Телефон в постели: Триггер #1. Стратегии: телефон физически в другой комнате; купи обычный будильник; зарядка на кухне; если проснулся ночью — не бери телефон.",
+        "Интернет без цели: Бесцельный серфинг. Стратегии: блокировщики (Cold Turkey/Canopy); открывай браузер только с целью; таймер 20 мин; удали браузер с телефона.",
+        "Социальные сети: Instagram, TikTok с эротикой. Стратегии: удали приложения с телефона; отпишись от провокационных аккаунтов; включи серый экран; таймер 15 мин в день.",
+        "Командировки / отель: Анонимность. Стратегии: установи блокировщики до поездки; сообщи партнёру; планируй вечера; ритуал прибытия: душ, звонок домой до открытия ноутбука.",
+        "После конфликта: Эмоциональное истощение. Стратегии: физическая нагрузка; позвони партнёру; запиши чувства; 10 мин на улице перед входом домой; горячий душ.",
+        "Недосыпание: -40% самоконтроля. Стратегии: если устал и один — красный флаг, позвони; ляг спать раньше; NSDR/Йога Нидра 20 мин.",
+        "Голод: Низкий сахар снижает контроль. Стратегии: НАЛТ-проверка (голоден?); держи здоровые снеки; не принимай решений на пустой желудок; регулярное питание.",
+        "Алкоголь: Снижает ингибиторный контроль. Стратегии: избегай первые 90 дней; если выпил — позвони партнёру; безалкогольные напитки; убери алкоголь из дома.",
+        "Физическое возбуждение без цели: Спонтанное возбуждение. Стратегии: не проверяй; холодный душ; интенсивная нагрузка; медитация; живой контакт (объятия) с партнёром.",
+        "Болезнь: Сниженный иммунитет. Стратегии: болезнь = красный флаг; сообщи партнёру; аудиокниги; попроси навестить; телефон в другой комнате.",
+        "Рационализация («один раз не считается»): Мозг придумывает доводы. Стратегии: узнай голос зависимости; запиши довод на бумаге; правило 10 минут; позвони партнёру; перечитай список причин.",
+        "Фантазии и воспоминания: Навязчивые мысли. Стратегии: ACT Defusion («я замечаю мысль»); не борись — наблюдай; замени образ; физическое прерывание; вспомни не удовольствие, а последствия.",
+        "Перфекционизм («я уже провалился»): Один срыв отменяет прогресс. Стратегии: один срыв ≠ два срыва; прогресс не линеен; заполни форму анализа; 100 правильных выборов не исчезли; позвони партнёру.",
+        "Мысли о «проверке»: Желание проверить flatline. Стратегии: flatline — признак исцеления, а не сигнал для проверки; проверка обнулит прогресс; прочитай о PIED на YBOP; позвони партнёру.",
+        "Flatline (эмоциональное онемение): Потеря либидо. Стратегии: Flatline — ПРИЗНАК ПРОГРЕССА; не проверяй; прочитай истории; усиль физические практики; поговори с партнёром; flatline заканчивается к 60-90 дню.",
+        "Случайный контент в интернете: Реклама, рекомендации. Стратегии: обнови фильтры; закрой вкладку; физиологический вздох; сообщи партнёру; 5-4-3-2-1.",
+        "Телевидение и стриминг: Сцены в сериалах. Стратегии: пропускай откровенные сцены; смотри не один; список безопасных жанров; вечерний просмотр до 22:00.",
+        "Рабочее место (компьютер): Офисный ПК. Стратегии: Cold Turkey на работе; работай в видимых местах; монитор на виду; рабочий компьютер — только для работы.",
+        "Определённые места: Комната, район. Стратегии: переставь мебель; новый ритуал в этом месте; избегай первые 90 дней; якорный вдох при входе.",
+        "Конфликт с партнёром: Ссора, отвержение. Стратегии: не убегай в порно; физическая нагрузка; напиши письмо; правило 30 минут перед разговором.",
+        "Сексуальное воздержание в паре: Длительное отсутствие интима. Стратегии: честный разговор; несексуальная близость; объясни reboot; терапия для пар.",
+        "Романтическое отвержение: Отказ, расставание. Стратегии: позвони другу; интенсивная тренировка; 48 часов погоревать; обратись к психологу.",
+        "Зависть и сравнение: Сравнение с порно/другими. Стратегии: порно — постановка; запиши нереалистичное ожидание; читай о реальной сексуальности.",
+        "Годовщина / дата начала: Праздники, триггерные даты. Стратегии: планируй заранее; создай новый ритуал; алкоголь — особый риск.",
+        "После достижения вехи (30,60,90): Зона самоуспокоения. Стратегии: не расслабляйся; отпразднуй и продолжай; обнови цели; позвони партнёру.",
+        "Накопленный стресс (HALT): Устал, голоден, зол, одинок. Стратегии: кризисный момент; активируй протокол; позвони партнёру СЕЙЧАС; выйди из помещения; еда, вода, прогулка."
+    ];
+    const rawReasons = [
+        "Десенсибилизация дофаминовой системы: рецепторы D2 в nucleus accumbens сокращаются в числе и чувствительности. Мозг перестаёт получать удовольствие от обычных вещей: еды, музыки, общения, природы. Всё кажется серым и скучным.",
+        "Уменьшение объёма серого вещества в префронтальной коре: чем больше стаж употребления порно, тем меньше объём ПФК — центра принятия решений, самоконтроля, планирования и эмпатии (МРТ-исследования Kühn & Gallinat, 2014).",
+        "Нарушение работы системы вознаграждения: мозг теряет способность нормально реагировать на реальные награды. Достижения, успех, близость — всё даёт всё меньше удовольствия.",
+        "Гиперреактивность на порно-триггеры: одновременно с десенсибилизацией к обычной жизни — гиперчувствительность к порно-триггерам. Мозг моментально реагирует на намёк на контент, запуская непреодолимую тягу.",
+        "Ослабление дофаминового тормоза: префронтальный тормоз (способность сказать 'нет' импульсу) слабеет. Ухудшается контроль над едой, деньгами, алкоголем, гневом.",
+        "Нарушение системы привязанности: окситоцин и вазопрессин начинают выделяться в ответ на экранные образы, а не на реального человека. Мозг учится «привязываться» к контенту, а не к людям.",
+        "Ослабление рабочей памяти: снижение объёма рабочей памяти и скорости обработки информации. Труднее удерживать в голове несколько задач, концентрироваться на сложном материале.",
+        "Нарушение циркадных ритмов: ночное употребление порно нарушает выработку мелатонина, ведёт к хроническому недосыпанию и нарушению восстановления мозга.",
+        "PIED — порно-индуцированная эректильная дисфункция: неспособность поддерживать эрекцию с реальным партнёром при полной эрекции от порно. Встречается у мужчин 20-30 лет без физических проблем.",
+        "Задержанная эякуляция и аноргазмия: невозможность достичь оргазма с реальным партнёром. Мозг «ожидает» уровня стимуляции, который может дать только порно.",
+        "Потеря влечения к реальным людям: сексуальный интерес переключается с реальных людей на экранные образы. Реальные партнёры воспринимаются как менее привлекательные.",
+        "Эскалация к экстремальному контенту: мозг адаптируется к текущему уровню стимуляции и требует всё более экстремального контента для того же эффекта. Прогрессирующая зависимость без «потолка».",
+        "Нереалистичные сексуальные ожидания: мозг формирует нереалистичные ожидания от секса на основе порно. Реальная близость воспринимается как «неправильная» или «недостаточно хорошая».",
+        "Сексуальная тревожность и тревога производительности: постоянный страх «не справиться» с реальным партнёром. Тревога о производительности сама по себе вызывает эректильную дисфункцию даже без PIED.",
+        "Хроническая депрессия: хроническая десенсибилизация дофаминовой системы — прямой механизм депрессии. Ангедония (неспособность получать удовольствие), упадок сил, потеря интереса к жизни.",
+        "Хроническая тревожность: постоянный фоновый стресс от тайны, стыда и страха. Нервная система хронически перегружена.",
+        "Токсический стыд: устойчивое ощущение «я плохой», «я сломан», «я ненормальный». В отличие от вины (я сделал плохое), стыд разрушает идентичность. Именно стыд питает зависимость по замкнутому кругу.",
+        "Социальная тревога: реальное общение вызывает нарастающий дискомфорт. Экранная стимуляция не требует уязвимости, оценки, риска отвержения. Мозг начинает избегать реальных социальных ситуаций.",
+        "Диссоциация и деперсонализация: ощущение, что смотришь на свою жизнь со стороны. Эмоциональное онемение. Неспособность быть «здесь и сейчас». Жизнь проходит мимо.",
+        "Нарушения концентрации (схожие с СДВГ): постоянная суперстимуляция тренирует мозг на короткие дофаминовые всплески. Способность к длительной концентрации деградирует.",
+        "Эмоциональная уплощённость: диапазон эмоций сужается. Трудно искренне радоваться, грустить, сочувствовать. Эмоциональная жизнь становится «пустой» и предсказуемой.",
+        "Компульсивность и ОКР-подобные паттерны: навязчивые мысли о порно, невозможность переключиться, ритуальное поведение вокруг употребления.",
+        "Эмоциональная недоступность для партнёра: эмоциональные потребности удовлетворяются через экран, а не через реальные отношения. Партнёр чувствует стену, холодность, отсутствие присутствия.",
+        "Предательство доверия и тайна: секрет зависимости создаёт стену лжи. Партнёр живёт рядом с человеком, которого не знает. Когда правда открывается — это часто разрушает отношения.",
+        "Объектификация реальных людей: привычка смотреть на людей как на объекты сексуального использования переносится на реальную жизнь. Разрушает способность к эмпатии и подлинной связи.",
+        "Избегание близости и уязвимости: реальная близость требует уязвимости (риска отвержения). Порно безопасно. Мозг всё сильнее избегает реальной близости.",
+        "Разрушение семьи: расставания, разводы, потеря доверия детей — реальные последствия, которые переживают тысячи людей с зависимостью.",
+        "Снижение концентрации и рабочей памяти: мозг натренирован на мгновенные дофаминовые всплески. Способность к длительной сфокусированной работе деградирует.",
+        "Потеря рабочего времени: часы в день тратятся на поиск, просмотр, восстановление. Потеря 5-15 рабочих часов в неделю.",
+        "Прокрастинация и откладывание: дофаминовый дисбаланс делает скучные, но важные задачи почти невозможными. Мозг постоянно ищет более лёгкий дофаминовый источник.",
+        "Упущенные карьерные возможности: годы, которые могли быть потрачены на развитие навыков, построение сети контактов, реализацию проектов, расходуются на зависимость.",
+        "Конфликт с собственными ценностями: человек делает то, что сам считает неправильным. «Я говорю одно, делаю другое» — раскол идентичности.",
+        "Искажённое представление о сексуальности и телах: порно формирует глубоко нереалистичный образ того, как выглядят и ведут себя люди.",
+        "Снижение самоуважения: «Я не могу контролировать себя даже в этом» — подрывает уверенность во всех остальных областях жизни.",
+        "Нормализация объектификации: систематическое восприятие людей как объектов для использования становится фоновым режимом восприятия.",
+        "Потеря жизненных целей и смысла: годы проходят, а значимых достижений нет. В 30-40 лет ощущение «прожитой вхолостую» жизни.",
+        "Двойная жизнь и потеря аутентичности: постоянное притворство истощает и делает невозможным настоящее присутствие.",
+        "Страх быть узнанным: что будет, если узнают коллеги, семья, партнёр? Хроническое напряжение разрушает способность быть открытым.",
+        "Нарушение гормонального баланса: хронически повышенный дофамин и резкое падение нарушают баланс тестостерона, пролактина, кортизола.",
+        "Хроническое недосыпание и малоподвижность: ночное употребление + часы перед экраном ведут к ожирению, болям в спине, ухудшению осанки.",
+        "Головные боли и синдром сухого глаза: хроническое напряжение глаз от экрана, нарушения сна и стресс.",
+        "Риск доступа к незаконному контенту и уголовной ответственности: эскалация может привести к CSAM — реальные сроки заключения.",
+        "Увольнение за употребление на работе: работодатели мониторят корпоративные сети, употребление на рабочем месте — основание для увольнения.",
+        "Утечка приватных данных и репутационный ущерб: сайты для взрослых — цели хакеров, данные могут быть скомпрометированы."
+    ];
+
+    // ---------- 180 уникальных фраз "Люди, прошедшие этот путь" из PDF (дни 1-180) ----------
+    const dailyPeopleMessages = [
+        "Люди описывают этот день как смесь решимости и тревоги. Многие чувствуют прилив мотивации — «медовый месяц» отказа. Некоторые замечают лёгкое напряжение и бессонницу в первую ночь.",
+        "Первая реальная тяга часто приходит на 2-й день, особенно вечером или перед сном. Мозг начинает «требовать» дофаминовый хит. Многие описывают навязчивые образы и раздражительность.",
+        "День 3 часто называют «первым испытанием». Тяга может быть очень сильной. Некоторые описывают раздражительность, нервозность, сложность с концентрацией. Это нормально.",
+        "Третья ночь — возможны яркие сексуальные сны. Это мозг «отрабатывает» старые паттерны. Не пугайся, это не срыв. Многие замечают, что сон стал поверхностным.",
+        "Пятый день — борьба с «аргументами» мозга. Ты начнёшь замечать, как ум придумывает причины и оправдания: «один раз не считается», «я заслуживаю». Это не ты, это зависимость.",
+        "Первая неделя близко. Многие замечают улучшение настроения и небольшой всплеск энергии. Тяга не исчезла, но стала более управляемой. Некоторые впервые за долгое время чувствуют утреннюю бодрость.",
+        "Одна неделя! По данным YBOP, менее 30% людей добираются до этой точки. Многие описывают смешанные чувства: гордость и скептицизм одновременно. Мозг начал перекалибровку.",
+        "Вторая неделя начинается. Для многих именно 8–10-й дни — второй пик тяги. Мозг адаптировался к первому отказу и «пробует снова». Некоторые описывают тревожность и усталость.",
+        "Многие сообщают о неожиданных триггерах на 9-й день: реклама, запах, случайная мысль — всё может запустить тягу. Это нормально. Мозг ищет любую «дверь». Твоя задача — её не открывать.",
+        "День 10 — психологически важная точка. Двузначное число. Многие отмечают первое ощущение «я действительно могу это сделать». Физически: либидо может вести себя хаотично.",
+        "Некоторые впервые за долгое время замечают спонтанное утреннее возбуждение без порно. Это ранний признак восстановления. Эмоционально: возможны перепады настроения и апатия — это норма.",
+        "Ближе к концу первых двух недель многие описывают первые признаки «flatline» — ощущение онемения, потери интереса к сексу вообще. Это НЕ сбой, это ПРОГРЕСС.",
+        "Предпоследний день первой фазы. Многие описывают ощущение «туннеля в конце» — уже видна первая веха. Тяга стала более предсказуемой: ты начинаешь узнавать свои триггеры.",
+        "Две недели! По данным клинических исследований, именно в этот период начинается реальная перестройка нейронных путей. Многие описывают первый период относительного спокойствия и ясности.",
+        "День 15: Половина первого месяца. Многие замечают первую «спокойную» неделю — тяга есть, но управляема. Некоторые описывают повышение уверенности в себе в социальных ситуациях.",
+        "День 16: Возможны резкие колебания настроения. Это дофаминовая система перестраивается. Некоторые описывают чувство «пустоты» — это нормальный этап, он пройдёт.",
+        "День 17: Многие замечают возросший интерес к реальным людям. Женщины или мужчины в жизни кажутся привлекательнее. Это признак восстановления естественной системы влечения.",
+        "День 18: Возможна «вторая волна» сильной тяги. Мозг делает ещё одну попытку. Многие описывают очень реалистичные сексуальные сны — это безопасный способ мозга «отработать» старые паттерны.",
+        "День 19: Большинство отмечают улучшение концентрации и памяти. Работа и учёба даются легче. Префронтальная кора восстанавливает функции.",
+        "День 20: Три недели! Многие описывают это как «переломный момент». Тяга впервые перестаёт казаться неодолимой — она приходит, но ты знаешь, что она пройдёт.",
+        "День 21: Некоторые описывают ощущение «суперсил» — повышенная социальная уверенность, больше энергии, лучшее настроение. Это дофаминовая система начинает возвращать чувствительность к здоровым стимулам.",
+        "День 22: Flatline может усилиться именно сейчас. Полное отсутствие либидо пугает многих. Помни: это не навсегда. Это признак исцеления, а не поломки.",
+        "День 23: Многие начинают замечать, что реальное общение стало приятнее. Разговоры с людьми кажутся более интересными. Это возвращение окситоцина и естественной системы привязанности.",
+        "День 24: Некоторые описывают первое ощущение «я не хочу возвращаться». Не просто «я держусь» — а настоящее «мне это не нужно». Это сдвиг идентичности.",
+        "День 25: Последняя неделя первого месяца. Большинство отмечают, что сон стал глубже и стабильнее. Тревожность снизилась. Это результат нормализации кортизола и дофамина.",
+        "День 26: Возможно возвращение воспоминаний из детства или прошлого, которые ты «заедал» порно. Это важная психологическая работа. Запиши их в дневник.",
+        "День 27: Многие описывают повышение мотивации к жизненным целям — спорту, карьере, отношениям. Это дофамин, высвобождаемый теперь из «правильных» источников.",
+        "День 28: Четыре недели. Большинство людей на этом этапе уже не испытывают острой ломки. Тяга стала «фоновым шумом», а не воплем. Мозг адаптируется.",
+        "День 29: Последний день перед большой вехой. Многие описывают смесь гордости и скептицизма: «неужели я дойду?» — Да. Завтра.",
+        "День 30: ПЕРВЫЙ БОЛЬШОЙ РУБЕЖ. По данным NoFap, лишь около 20% людей достигают 30 дней. Большинство описывают этот день как «точку невозврата» — они уже не вернутся к старому.",
+        "День 31: Начало второго месяца. Многие описывают ощущение стабильности. Тяга есть, но управляема. Самое время углублять практики.",
+        "День 32: Мозг активно перестраивает нейронные связи. Некоторые замечают возвращение давно забытых эмоций — радости, любопытства, интереса к жизни.",
+        "День 33: Многие сообщают об улучшении кожи, голоса, осанки. Это гормональные изменения — тестостерон и дофамин работают иначе.",
+        "День 34: Возможен период «серого тумана» — эмоциональная нейтральность, ничего не хочется. Это нормальная фаза перекалибровки. Пройдёт.",
+        "День 35: Социальная уверенность растёт. Многие описывают лёгкость в разговорах, зрительном контакте, общении с незнакомыми людьми.",
+        "День 36: Сексуальная энергия может вернуться с новой силой, но теперь она направлена на реальных людей. Это позитивный знак, но и риск — не «проверяй» себя порно.",
+        "День 37: Некоторые описывают первые признаки восстановления при PIED — более частые и устойчивые эрекции в реальных ситуациях.",
+        "День 38: Многие замечают, что прошлые триггеры стали менее острыми. Рекламный баннер, который раньше вызывал тягу — теперь просто баннер.",
+        "День 39: 45 дней — половина классического 90-дневного рубежа. Большинство описывают это как ощущение «я пересёк экватор».",
+        "День 40: Возможна волна ностальгии по «старой жизни» — мозг пытается романтизировать прошлое. Это иллюзия. Помни, каково было на самом деле.",
+        "День 41: Многие отмечают улучшение отношений с близкими — больше терпения, присутствия, интереса к реальным людям.",
+        "День 42: Шесть недель. Некоторые замечают, что стали меньше зависеть от внешнего одобрения. Самооценка восстанавливается.",
+        "День 43: Некоторые описывают первый опыт, когда встреча с реальным человеком вызвала больше возбуждения, чем когда-либо вызывало порно.",
+        "День 44: Многие замечают, что стали менее реактивны на стресс. Мозг буквально научился лучше регулировать кортизол.",
+        "День 45: 55 дней. Твой мозг провёл почти два месяца без суперстимуляции. Рецепторы продолжают восстанавливаться.",
+        "День 46: Многие описывают возвращение способности к глубокой концентрации — читать книги, работать без отвлечений, быть в моменте.",
+        "День 47: Некоторые впервые за многие годы испытывают то, что называют «настоящей близостью» с другим человеком — без экрана как посредника.",
+        "День 48: 58 дней. Почти два месяца. Ты в очень небольшом проценте людей, которые дошли сюда.",
+        "День 49: Предпоследний день второго месяца. Многие описывают возросшую ясность мышления и способность принимать решения.",
+        "День 50: 60 дней! Два месяца. По нейронаучным данным, в этот период объём серого вещества в префронтальной коре начинает восстанавливаться.",
+        "День 51: Начало второго месяца. Многие описывают ощущение стабильности. Тяга есть, но управляема. Самое время углублять практики.",
+        "День 52: Мозг активно перестраивает нейронные связи. Некоторые замечают возвращение давно забытых эмоций — радости, любопытства, интереса к жизни.",
+        "День 53: Многие сообщают об улучшении кожи, голоса, осанки. Это гормональные изменения — тестостерон и дофамин работают иначе.",
+        "День 54: Возможен период «серого тумана» — эмоциональная нейтральность, ничего не хочется. Это нормальная фаза перекалибровки. Пройдёт.",
+        "День 55: Социальная уверенность растёт. Многие описывают лёгкость в разговорах, зрительном контакте, общении с незнакомыми людьми.",
+        "День 56: Спорт становится всё более важным якорем. Люди, регулярно тренирующиеся, имеют значительно меньше срывов на этом этапе.",
+        "День 57: Некоторые описывают первые признаки восстановления при PIED — более частые и устойчивые эрекции в реальных ситуациях.",
+        "День 58: Многие замечают, что прошлые триггеры стали менее острыми. Рекламный баннер, который раньше вызывал тягу — теперь просто баннер.",
+        "День 59: 45 дней — половина классического 90-дневного рубежа. Большинство описывают это как ощущение «я пересёк экватор».",
+        "День 60: Возможна волна ностальгии по «старой жизни» — мозг пытается романтизировать прошлое. Это иллюзия. Помни, каково было на самом деле.",
+        "День 61: Начало третьего месяца. Большинство описывают ощущение устойчивости — «я знаю, что могу справиться». Это не самоуспокоение, это зрелость.",
+        "День 62: Многие на этом этапе начинают работать с психологом — и описывают это как «наконец-то дошёл до корней». Поверхностная борьба позади.",
+        "День 63: Появляется способность к настоящей эмоциональной близости — не только физической. Это важный признак восстановления.",
+        "День 64: Большинство людей на 65-й день описывают значительное улучшение качества сна — более глубокий, восстанавливающий сон.",
+        "День 65: Многие замечают, что реакция на красивых людей в жизни стала более «человеческой» — интерес, а не объектификация.",
+        "День 66: Появляется способность к настоящей эмоциональной близости — не только физической. Это важный признак восстановления.",
+        "День 67: 70 дней. Большинство описывают этот момент как «уже не борьба — теперь просто жизнь». Сдвиг произошёл.",
+        "День 68: Предупреждение: 70–80 дни — зона «ложного самоуспокоения». Многие срывы происходят именно здесь. Не расслабляйся.",
+        "День 69: Некоторые описывают первый опыт здоровой сексуальности без механических мыслей, без сравнений с экраном — просто живое ощущение.",
+        "День 70: 75 дней. Три четверти классического рубежа. По данным YBOP, на этом этапе большинство мужчин с PIED видят значительное улучшение.",
+        "День 71: Многие отмечают, что мысли о порно стали реже и слабее. Они приходят, но не «захватывают» — ты наблюдаешь их как облака.",
+        "День 72: Социальная жизнь большинства людей на этом этапе заметно обогатилась. Больше встреч, больше разговоров, больше настоящих связей.",
+        "День 73: 80 дней. Четыре пятых до финала первого квартала. Многие описывают это как «я уже другой человек».",
+        "День 74: Некоторые замечают, что прошлые «любимые» категории контента теперь вызывают лишь нейтральную реакцию — не привлечение, не отвращение, просто ничего.",
+        "День 75: 85 дней. Многие на этом этапе описывают возвращение «нормального» либидо — направленного на реальных людей, а не на экранные образы.",
+        "День 76: Большинство людей, дошедших до 85+ дней, говорят: «Я больше не вижу возврата как опцию». Это изменение идентичности.",
+        "День 77: 88 дней. Двое суток до большой вехи. Держись.",
+        "День 78: 89 дней. Завтра — 90. Многие описывают смешанные чувства: гордость, облегчение, лёгкий страх «а вдруг я расслаблюсь». Не расслабляйся.",
+        "День 90. ТРИ МЕСЯЦА. Это клинически значимый рубеж выздоровления. По нейронаучным данным, в этот период происходят измеримые изменения в префронтальной коре.",
+        "День 80: Четыре пятых пути до первого квартала. Многие описывают этот этап как 'я уже другой человек'. Мысли о порно стали реже и слабее — они приходят, но уже не захватывают.",
+        "День 81: Начало третьего месяца. Большинство описывают ощущение устойчивости — «я знаю, что могу справиться». Это не самоуспокоение, это зрелость.",
+        "День 82: Многие на этом этапе начинают работать с психологом — и описывают это как «наконец-то дошёл до корней». Поверхностная борьба позади.",
+        "День 83: Возможна волна осознаний о прошлом — почему это началось, что это заглушало. Это важная, хоть и болезненная работа.",
+        "День 84: Большинство людей на 65-й день описывают значительное улучшение качества сна — более глубокий, восстанавливающий сон.",
+        "День 85: Многие замечают, что реакция на красивых людей в жизни стала более «человеческой» — интерес, а не объектификация.",
+        "День 86: Появляется способность к настоящей эмоциональной близости — не только физической. Это важный признак восстановления.",
+        "День 87: 70 дней. Большинство описывают этот момент как «уже не борьба — теперь просто жизнь». Сдвиг произошёл.",
+        "День 88: Предупреждение: 70–80 дни — зона «ложного самоуспокоения». Многие срывы происходят именно здесь. Не расслабляйся.",
+        "День 89: Некоторые описывают первый опыт здоровой сексуальности без механических мыслей, без сравнений с экраном — просто живое ощущение.",
+        "День 90: ТРИ МЕСЯЦА! Это клинически значимый рубеж выздоровления. По нейронаучным данным, именно в этот период происходят измеримые изменения в префронтальной коре.",
+        "День 91: Многие описывают 91-й день как начало 'нормальной жизни'. Не борьбы, а просто жизни без порно.",
+        "День 92: Эмоциональная регуляция значительно улучшилась. Стресс не требует немедленного облегчения.",
+        "День 93: Социальная уверенность на новом уровне. Разговоры с незнакомыми людьми перестали быть тревожными.",
+        "День 94: 100 дней! По статистике, ты в топ 3–5% всех, кто начинал этот путь. Большинство описывают это как поворотный момент идентичности.",
+        "День 95: Многие замечают возвращение спонтанного творчества — желание рисовать, писать, создавать что-то.",
+        "День 96: Либидо стабилизировалось. Оно реагирует на реальных людей, а не на экранные паттерны.",
+        "День 97: 110 дней. Многие описывают первые по-настоящему глубокие интимные переживания с реальным партнёром.",
+        "День 98: Способность к длительной концентрации восстановилась. Книги, фильмы, разговоры держат внимание.",
+        "День 99: 120 дней — четыре месяца. Большинство говорят: «Я не могу поверить, каким я был раньше».",
+        "День 100: Ты в топ 3–5% всех, кто начинал этот путь. Многие описывают день 100 как 'переломный момент идентичности' — уже не 'я стараюсь не смотреть порно', а 'я не смотрю порно'.",
+        "День 101: Отношения с близкими качественно изменились. Больше присутствия, меньше раздражения.",
+        "День 102: 135 дней. Финальная фаза начинается. Большинство описывают это как ощущение устойчивости — «это теперь часть меня».",
+        "День 103: Многие описывают 91-й день как начало 'нормальной жизни'. Не борьбы, а просто жизни без порно.",
+        "День 104: Эмоциональная регуляция значительно улучшилась. Стресс не требует немедленного облегчения.",
+        "День 105: Социальная уверенность на новом уровне. Разговоры с незнакомыми людьми перестали быть тревожными.",
+        "День 106: 100 дней! По статистике, ты в топ 3–5% всех, кто начинал этот путь. Большинство описывают это как поворотный момент идентичности.",
+        "День 107: Многие замечают возвращение спонтанного творчества — желание рисовать, писать, создавать что-то.",
+        "День 108: Либидо стабилизировалось. Оно реагирует на реальных людей, а не на экранные паттерны.",
+        "День 109: 110 дней. Многие описывают первые по-настоящему глубокие интимные переживания с реальным партнёром.",
+        "День 110: Способность к длительной концентрации восстановилась. Книги, фильмы, разговоры держат внимание.",
+        "День 111: 120 дней — четыре месяца. Большинство говорят: «Я не могу поверить, каким я был раньше».",
+        "День 112: Помощь другим — многие на 120+ дней начинают делиться опытом в сообществах. Это укрепляет собственное выздоровление.",
+        "День 113: Отношения с близкими качественно изменились. Больше присутствия, меньше раздражения.",
+        "День 114: 135 дней. Финальная фаза начинается. Большинство описывают это как ощущение устойчивости — «это теперь часть меня».",
+        "День 115: Многие описывают 91-й день как начало 'нормальной жизни'. Не борьбы, а просто жизни без порно.",
+        "День 116: Эмоциональная регуляция значительно улучшилась. Стресс не требует немедленного облегчения.",
+        "День 117: Социальная уверенность на новом уровне. Разговоры с незнакомыми людьми перестали быть тревожными.",
+        "День 118: 100 дней! По статистике, ты в топ 3–5% всех, кто начинал этот путь. Большинство описывают это как поворотный момент идентичности.",
+        "День 119: Многие замечают возвращение спонтанного творчества — желание рисовать, писать, создавать что-то.",
+        "День 120: Либидо стабилизировалось. Оно реагирует на реальных людей, а не на экранные паттерны.",
+        "День 121: 110 дней. Многие описывают первые по-настоящему глубокие интимные переживания с реальным партнёром.",
+        "День 122: Способность к длительной концентрации восстановилась. Книги, фильмы, разговоры держат внимание.",
+        "День 123: 120 дней — четыре месяца. Большинство говорят: «Я не могу поверить, каким я был раньше».",
+        "День 124: Помощь другим — многие на 120+ дней начинают делиться опытом в сообществах. Это укрепляет собственное выздоровление.",
+        "День 125: Отношения с близкими качественно изменились. Больше присутствия, меньше раздражения.",
+        "День 126: 135 дней. Финальная фаза начинается. Большинство описывают это как ощущение устойчивости — «это теперь часть меня».",
+        "День 127: Многие описывают 91-й день как начало 'нормальной жизни'. Не борьбы, а просто жизни без порно.",
+        "День 128: Эмоциональная регуляция значительно улучшилась. Стресс не требует немедленного облегчения.",
+        "День 129: Социальная уверенность на новом уровне. Разговоры с незнакомыми людьми перестали быть тревожными.",
+        "День 130: 100 дней! По статистике, ты в топ 3–5% всех, кто начинал этот путь. Большинство описывают это как поворотный момент идентичности.",
+        "День 131: Многие замечают возвращение спонтанного творчества — желание рисовать, писать, создавать что-то.",
+        "День 132: Либидо стабилизировалось. Оно реагирует на реальных людей, а не на экранные паттерны.",
+        "День 133: 110 дней. Многие описывают первые по-настоящему глубокие интимные переживания с реальным партнёром.",
+        "День 134: Способность к длительной концентрации восстановилась. Книги, фильмы, разговоры держат внимание.",
+        "День 135: Финальная фаза начинается. Большинство людей на этом этапе описывают трезвость как устойчивую часть своей личности — 'это теперь просто кто я есть'.",
+        "День 136: Большинство людей на этом этапе описывают трезвость как 'новую норму' — не усилие, а просто кто я есть.",
+        "День 137: 150 дней — пять месяцев. Статистически значимое изменение структуры мозга подтверждено МРТ-исследованиями.",
+        "День 138: Многие описывают полное восстановление при PIED — нормальная эректильная функция в реальных ситуациях.",
+        "День 139: 160 дней. Ты начинаешь замечать, что помогаешь другим — иногда просто своим примером.",
+        "День 140: Долгосрочные триггеры всё ещё существуют: стресс, одиночество, алкоголь. Знай их. Управляй ими.",
+        "День 141: 170 дней. Почти полгода. Большинство людей на этом этапе говорят: 'Я не могу представить возврат'.",
+        "День 142: 180 дней. Большинство описывают этот день как смесь триумфа, благодарности и скромности. Путь продолжается.",
+        "День 143: Большинство людей на этом этапе описывают трезвость как 'новую норму' — не усилие, а просто кто я есть.",
+        "День 144: 150 дней — пять месяцев. Статистически значимое изменение структуры мозга подтверждено МРТ-исследованиями.",
+        "День 145: Многие описывают полное восстановление при PIED — нормальная эректильная функция в реальных ситуациях.",
+        "День 146: 160 дней. Ты начинаешь замечать, что помогаешь другим — иногда просто своим примером.",
+        "День 147: Долгосрочные триггеры всё ещё существуют: стресс, одиночество, алкоголь. Знай их. Управляй ими.",
+        "День 148: 170 дней. Почти полгода. Большинство людей на этом этапе говорят: 'Я не могу представить возврат'.",
+        "День 149: 180 дней. Большинство описывают этот день как смесь триумфа, благодарности и скромности. Путь продолжается.",
+        "День 150: Большинство людей на этом этапе описывают трезвость как 'новую норму' — не усилие, а просто кто я есть.",
+        "День 151: 150 дней — пять месяцев. Статистически значимое изменение структуры мозга подтверждено МРТ-исследованиями.",
+        "День 152: Многие описывают полное восстановление при PIED — нормальная эректильная функция в реальных ситуациях.",
+        "День 153: 160 дней. Ты начинаешь замечать, что помогаешь другим — иногда просто своим примером.",
+        "День 154: Долгосрочные триггеры всё ещё существуют: стресс, одиночество, алкоголь. Знай их. Управляй ими.",
+        "День 155: 170 дней. Почти полгода. Большинство людей на этом этапе говорят: 'Я не могу представить возврат'.",
+        "День 156: 180 дней. Большинство описывают этот день как смесь триумфа, благодарности и скромности. Путь продолжается.",
+        "День 157: Большинство людей на этом этапе описывают трезвость как 'новую норму' — не усилие, а просто кто я есть.",
+        "День 158: 150 дней — пять месяцев. Статистически значимое изменение структуры мозга подтверждено МРТ-исследованиями.",
+        "День 159: Многие описывают полное восстановление при PIED — нормальная эректильная функция в реальных ситуациях.",
+        "День 160: 160 дней. Ты начинаешь замечать, что помогаешь другим — иногда просто своим примером.",
+        "День 161: Долгосрочные триггеры всё ещё существуют: стресс, одиночество, алкоголь. Знай их. Управляй ими.",
+        "День 162: 170 дней. Почти полгода. Большинство людей на этом этапе говорят: 'Я не могу представить возврат'.",
+        "День 163: 180 дней. Большинство описывают этот день как смесь триумфа, благодарности и скромности. Путь продолжается.",
+        "День 164: Большинство людей на этом этапе описывают трезвость как 'новую норму' — не усилие, а просто кто я есть.",
+        "День 165: 150 дней — пять месяцев. Статистически значимое изменение структуры мозга подтверждено МРТ-исследованиями.",
+        "День 166: Многие описывают полное восстановление при PIED — нормальная эректильная функция в реальных ситуациях.",
+        "День 167: 160 дней. Ты начинаешь замечать, что помогаешь другим — иногда просто своим примером.",
+        "День 168: Долгосрочные триггеры всё ещё существуют: стресс, одиночество, алкоголь. Знай их. Управляй ими.",
+        "День 169: 170 дней. Почти полгода. Большинство людей на этом этапе говорят: 'Я не могу представить возврат'.",
+        "День 170: 180 дней. Большинство описывают этот день как смесь триумфа, благодарности и скромности. Путь продолжается.",
+        "День 171: Большинство людей на этом этапе описывают трезвость как 'новую норму' — не усилие, а просто кто я есть.",
+        "День 172: 150 дней — пять месяцев. Статистически значимое изменение структуры мозга подтверждено МРТ-исследованиями.",
+        "День 173: Многие описывают полное восстановление при PIED — нормальная эректильная функция в реальных ситуациях.",
+        "День 174: 160 дней. Ты начинаешь замечать, что помогаешь другим — иногда просто своим примером.",
+        "День 175: Долгосрочные триггеры всё ещё существуют: стресс, одиночество, алкоголь. Знай их. Управляй ими.",
+        "День 176: 170 дней. Почти полгода. Большинство людей на этом этапе говорят: 'Я не могу представить возврат'.",
+        "День 177: 180 дней. Большинство описывают этот день как смесь триумфа, благодарности и скромности. Путь продолжается.",
+        "День 178: Большинство людей на этом этапе описывают трезвость как 'новую норму' — не усилие, а просто кто я есть.",
+        "День 179: 150 дней — пять месяцев. Статистически значимое изменение структуры мозга подтверждено МРТ-исследованиями.",
+        "День 180: ТЫ СДЕЛАЛ ЭТО. По данным различных сообществ выздоровления, менее 5% людей, начавших этот путь, достигают 180 дней. Большинство описывают этот день как начало новой жизни, а не конец пути."
+    ];
+
+    // Инициализация БД (stories, hacks, triggers, reasons)
+    let dbStories = [], dbHacks = [], dbTriggers = [], dbReasons = [];
+    let relapseHistory = JSON.parse(localStorage.getItem('f_relapse_history')) || [];
+    
+    // ---------- НОВАЯ БД ДЛЯ БАДОВ ----------
+    let dbSupplements = [];  // { id, name, dose, time, description, enabled }
+    const defaultSupplements = [
+        { id: 1001, name: "L-Тирозин", dose: "500-1000 мг", time: "Утром натощак", description: "Прямой прекурсор дофамина и норадреналина", enabled: true },
+        { id: 1002, name: "Магний глицинат", dose: "400 мг", time: "Вечером", description: "Регулирует NMDA-рецепторы, снижает тревожность", enabled: true },
+        { id: 1003, name: "Витамин D3+K2", dose: "5000 МЕ D3 + K2", time: "Утром с едой", description: "Дефицит D3 связан с депрессией и снижением дофамина", enabled: true },
+        { id: 1004, name: "Омега-3 (EPA/DHA)", dose: "2-3 г EPA+DHA", time: "День с едой", description: "Восстанавливают мембраны нейронов", enabled: true },
+        { id: 1005, name: "Цинк пиколинат", dose: "15-25 мг", time: "Вечером с едой", description: "Модулятор дофаминовых рецепторов D4", enabled: true },
+        { id: 1006, name: "Витамин B-комплекс", dose: "по инструкции", time: "Утром с едой", description: "B6 — кофактор синтеза дофамина", enabled: true },
+        { id: 1007, name: "Ашваганда KSM-66", dose: "300 мг 2×/день", time: "Утром и вечером", description: "Снижает кортизол на 27%, уменьшает тревожность", enabled: true },
+        { id: 1008, name: "NAC (N-ацетилцистеин)", dose: "600 мг 2×/день", time: "Утром и вечером", description: "Восстанавливает глутаматный баланс", enabled: true },
+        { id: 1009, name: "L-Теанин", dose: "200 мг", time: "При тяге или перед сном", description: "Повышает альфа-волны, снижает тревогу без седации", enabled: true },
+        { id: 1010, name: "Родиола розовая", dose: "400 мг", time: "Утром натощак", description: "Повышает дофамин и серотонин", enabled: true },
+        { id: 1011, name: "Lion's Mane", dose: "1000 мг 2×/день", time: "Утром и днём с едой", description: "Стимулирует NGF и BDNF", enabled: true },
+        { id: 1012, name: "Фосфатидилсерин", dose: "300 мг", time: "День с едой", description: "Структурный компонент нейронных мембран", enabled: true },
+        { id: 1013, name: "Bacopa Monnieri", dose: "300 мг", time: "День с едой", description: "Замедляет распад дофамина и серотонина", enabled: true },
+        { id: 1014, name: "Creatine моногидрат", dose: "5 г", time: "В любое время", description: "Повышает энергетический метаболизм нейронов", enabled: true },
+        { id: 1015, name: "Resveratrol / PQQ", dose: "100-200 мг / 20 мг", time: "С жирной едой", description: "PQQ стимулирует митохондриогенез в нейронах", enabled: true }
+    ];
+    
+    function loadSupplements() {
+        const stored = localStorage.getItem('f_kb_supplements');
+        if (stored) {
+            dbSupplements = JSON.parse(stored);
+        } else {
+            dbSupplements = defaultSupplements;
+            saveSupplements();
+        }
+        updateSupplementsCount();
+        renderAllKnowledgeLists();
+        renderSupplementProtocol();
+    }
+    function saveSupplements() {
+        localStorage.setItem('f_kb_supplements', JSON.stringify(dbSupplements));
+        updateSupplementsCount();
+        renderAllKnowledgeLists();
+    }
+    function updateSupplementsCount() {
+        const countEl = document.getElementById('supplements-count');
+        if (countEl) countEl.innerText = dbSupplements.length;
+    }
+    function addSupplementItem() {
+        const name = document.getElementById('new-supp-name')?.value.trim();
+        const dose = document.getElementById('new-supp-dose')?.value.trim();
+        const time = document.getElementById('new-supp-time')?.value.trim();
+        if (!name) { alert('Введите название'); return; }
+        const newId = Date.now();
+        dbSupplements.push({ id: newId, name, dose: dose || '—', time: time || 'День', description: '', enabled: true });
+        saveSupplements();
+        if (document.getElementById('new-supp-name')) document.getElementById('new-supp-name').value = '';
+        if (document.getElementById('new-supp-dose')) document.getElementById('new-supp-dose').value = '';
+        if (document.getElementById('new-supp-time')) document.getElementById('new-supp-time').value = '';
+        renderAllKnowledgeLists();
+        renderSupplementProtocol();
+    }
+    function toggleSupplementEnabled(id, enabled) {
+        const item = dbSupplements.find(s => s.id == id);
+        if (item) { item.enabled = enabled; saveSupplements(); renderSupplementProtocol(); }
+    }
+    function deleteSupplementItem(id) {
+        dbSupplements = dbSupplements.filter(s => s.id != id);
+        saveSupplements();
+        renderAllKnowledgeLists();
+        renderSupplementProtocol();
+    }
+    function renderSupplementsList() {
+        const container = document.getElementById('knowledge-supplements-list');
+        if (!container) return;
+        if (!dbSupplements.length) { container.innerHTML = '<div class="multi-entry-item">Нет добавок</div>'; return; }
+        container.innerHTML = dbSupplements.map(sup => `
+            <div class="knowledge-item">
+                <div class="knowledge-item-text">
+                    <strong>${escapeHtml(sup.name)}</strong> — ${escapeHtml(sup.dose)}, ${escapeHtml(sup.time)}
+                    ${sup.description ? `<br><span class="text-muted" style="font-size:10px;">${escapeHtml(sup.description)}</span>` : ''}
+                </div>
+                <div class="knowledge-item-actions">
+                    <label style="display:flex;align-items:center;gap:4px;font-size:11px;">
+                        <input type="checkbox" ${sup.enabled?'checked':''} onchange="toggleSupplementEnabled(${sup.id}, this.checked)"> Показывать
+                    </label>
+                    <button class="btn-icon delete-btn" onclick="deleteSupplementItem(${sup.id})">🗑️</button>
+                </div>
+            </div>
+        `).join('');
+    }
+    
+    // Группировка БАДов по времени приема и рендер протокола
+    function getTimeGroup(timeStr) {
+        const lower = timeStr.toLowerCase();
+        if (lower.includes('утро') || lower.includes('morning') || lower.includes('натощак') || lower.includes('завтрак')) return 'morning';
+        if (lower.includes('вечер') || lower.includes('night') || lower.includes('перед сном')) return 'evening';
+        return 'day';
+    }
+    function renderSupplementProtocol() {
+        const container = document.getElementById('supplement-list');
+        const dateEl = document.getElementById('supplement-protocol-date');
+        if (!container) return;
+        const today = new Date().toISOString().slice(0,10);
+        if (dateEl) dateEl.innerText = `📅 ${today}`;
+        const enabledSupps = dbSupplements.filter(s => s.enabled);
+        if (enabledSupps.length === 0) {
+            container.innerHTML = '<div class="quote-box">Нет активных БАДов. Добавьте их в разделе "База знаний" → "БАДы".</div>';
+            return;
+        }
+        const groups = { morning: [], day: [], evening: [] };
+        enabledSupps.forEach(sup => {
+            const group = getTimeGroup(sup.time);
+            groups[group].push(sup);
+        });
+        ['morning', 'day', 'evening'].forEach(g => groups[g].sort((a,b) => a.name.localeCompare(b.name)));
+        
+        let html = '';
+        if (groups.morning.length) {
+            html += `<div class="supplement-time-group"><div class="supplement-time-title">🌅 Утро</div>`;
+            groups.morning.forEach(sup => {
+                const checked = localStorage.getItem(`supp_taken_${today}_${sup.id}`) === 'true';
+                html += `
+                    <div class="supplement-item">
+                        <div class="supplement-info">
+                            <div class="supplement-name">${escapeHtml(sup.name)}</div>
+                            <div class="supplement-details">${escapeHtml(sup.dose)} • ${escapeHtml(sup.time)}</div>
+                        </div>
+                        <input type="checkbox" class="supplement-checkbox" data-id="${sup.id}" ${checked ? 'checked' : ''} onchange="toggleSupplementTaken(this, '${today}', ${sup.id})">
+                    </div>
+                `;
+            });
+            html += `</div>`;
+        }
+        if (groups.day.length) {
+            html += `<div class="supplement-time-group"><div class="supplement-time-title">☀️ День</div>`;
+            groups.day.forEach(sup => {
+                const checked = localStorage.getItem(`supp_taken_${today}_${sup.id}`) === 'true';
+                html += `
+                    <div class="supplement-item">
+                        <div class="supplement-info">
+                            <div class="supplement-name">${escapeHtml(sup.name)}</div>
+                            <div class="supplement-details">${escapeHtml(sup.dose)} • ${escapeHtml(sup.time)}</div>
+                        </div>
+                        <input type="checkbox" class="supplement-checkbox" data-id="${sup.id}" ${checked ? 'checked' : ''} onchange="toggleSupplementTaken(this, '${today}', ${sup.id})">
+                    </div>
+                `;
+            });
+            html += `</div>`;
+        }
+        if (groups.evening.length) {
+            html += `<div class="supplement-time-group"><div class="supplement-time-title">🌙 Вечер</div>`;
+            groups.evening.forEach(sup => {
+                const checked = localStorage.getItem(`supp_taken_${today}_${sup.id}`) === 'true';
+                html += `
+                    <div class="supplement-item">
+                        <div class="supplement-info">
+                            <div class="supplement-name">${escapeHtml(sup.name)}</div>
+                            <div class="supplement-details">${escapeHtml(sup.dose)} • ${escapeHtml(sup.time)}</div>
+                        </div>
+                        <input type="checkbox" class="supplement-checkbox" data-id="${sup.id}" ${checked ? 'checked' : ''} onchange="toggleSupplementTaken(this, '${today}', ${sup.id})">
+                    </div>
+                `;
+            });
+            html += `</div>`;
+        }
+        container.innerHTML = html;
+    }
+    function toggleSupplementTaken(checkbox, date, suppId) {
+        localStorage.setItem(`supp_taken_${date}_${suppId}`, checkbox.checked ? 'true' : 'false');
+    }
+    
+    // ---------- ОСТАЛЬНЫЕ ФУНКЦИИ (без изменений, только вызов загрузки БАДов) ----------
+    function loadDatabase() {
+        dbStories = JSON.parse(localStorage.getItem('f_kb_stories')) || rawStories.map((text, idx) => ({ id: idx, text, enabled: true }));
+        dbHacks = JSON.parse(localStorage.getItem('f_kb_hacks')) || rawHacks.map((text, idx) => ({ id: idx, text, enabled: true }));
+        dbTriggers = JSON.parse(localStorage.getItem('f_kb_triggers')) || rawTriggers.map((text, idx) => ({ id: idx, text, enabled: true }));
+        dbReasons = JSON.parse(localStorage.getItem('f_kb_reasons')) || rawReasons.map((text, idx) => ({ id: idx, text, enabled: true }));
+        updateCounters();
+        renderRelapseHistory();
+        renderCalendar();
+        loadSupplements();
+    }
+    function updateCounters() { 
+        ['stories','hacks','triggers','reasons'].forEach(c=>{
+            let el=document.getElementById(`${c}-count`); 
+            if(el) el.innerText = eval(`db${c.charAt(0).toUpperCase()+c.slice(1)}`).length;
+        });
+        updateSupplementsCount();
+    }
+    function saveAll() { 
+        localStorage.setItem('f_kb_stories', JSON.stringify(dbStories)); 
+        localStorage.setItem('f_kb_hacks', JSON.stringify(dbHacks)); 
+        localStorage.setItem('f_kb_triggers', JSON.stringify(dbTriggers)); 
+        localStorage.setItem('f_kb_reasons', JSON.stringify(dbReasons)); 
+        updateCounters(); 
+    }
+    function saveRelapseHistory() { localStorage.setItem('f_relapse_history', JSON.stringify(relapseHistory)); renderRelapseHistory(); renderCalendar(); }
+    function renderRelapseHistory() {
+        let container = document.getElementById('relapse-history-list');
+        if (!container) return;
+        if (relapseHistory.length === 0) { container.innerHTML = '<div class="multi-entry-item">Нет записей о срывах. Ты справляешься!</div>'; return; }
+        container.innerHTML = relapseHistory.slice().reverse().map(item => `<div class="relapse-history-item"><div class="relapse-history-date">📅 ${item.date}</div><div><span class="relapse-history-trigger">Триггер:</span> ${escapeHtml(item.trigger)}</div><div><span class="relapse-history-trigger">Как избегать:</span> ${escapeHtml(item.prevention)}</div></div>`).join('');
+    }
+    function clearRelapseHistory() { if (confirm('Точно очистить всю историю срывов?')) { relapseHistory = []; saveRelapseHistory(); } }
+    
+    const monthNames = ["январь", "февраль", "март", "апрель", "май", "июнь", "июль", "август", "сентябрь", "октябрь", "ноябрь", "декабрь"];
+    let currentCalendarDate = new Date();
+    function renderCalendar() {
+        const container = document.getElementById('relapse-calendar');
+        if (!container) return;
+        const year = currentCalendarDate.getFullYear();
+        const month = currentCalendarDate.getMonth();
+        const firstDay = new Date(year, month, 1).getDay();
+        const daysInMonth = new Date(year, month + 1, 0).getDate();
+        const today = new Date();
+        const todayStr = today.toISOString().slice(0,10);
+        const relapseDates = new Set();
+        relapseHistory.forEach(item => {
+            const datePart = item.date.split(',')[0];
+            const parsed = new Date(datePart);
+            if (!isNaN(parsed)) relapseDates.add(parsed.toISOString().slice(0,10));
+        });
+        let html = `<div class="calendar-header"><button onclick="prevMonth()">◀</button><span>${monthNames[month]} ${year}</span><button onclick="nextMonth()">▶</button></div><div class="calendar-weekdays"><span>Пн</span><span>Вт</span><span>Ср</span><span>Чт</span><span>Пт</span><span>Сб</span><span>Вс</span></div><div class="calendar-days">`;
+        let day = 1;
+        for (let i = 0; i < 42; i++) {
+            if (i < (firstDay + 6) % 7) { html += `<div class="calendar-day empty"></div>`; }
+            else if (day <= daysInMonth) {
+                const dateStr = `${year}-${(month+1).toString().padStart(2,'0')}-${day.toString().padStart(2,'0')}`;
+                const hasRelapse = relapseDates.has(dateStr);
+                const isToday = dateStr === todayStr;
+                html += `<div class="calendar-day ${hasRelapse ? 'has-relapse' : ''} ${isToday ? 'today' : ''}" onclick="showRelapseDetails('${dateStr}')">${day}${hasRelapse ? '<div class="relapse-dot"></div>' : ''}</div>`;
+                day++;
+            } else { html += `<div class="calendar-day empty"></div>`; }
+        }
+        html += `</div>`;
+        container.innerHTML = html;
+    }
+    function prevMonth() { currentCalendarDate.setMonth(currentCalendarDate.getMonth() - 1); renderCalendar(); }
+    function nextMonth() { currentCalendarDate.setMonth(currentCalendarDate.getMonth() + 1); renderCalendar(); }
+    function showRelapseDetails(dateStr) {
+        const relapsesOnDate = relapseHistory.filter(item => {
+            const itemDate = item.date.split(',')[0];
+            const parsed = new Date(itemDate);
+            return !isNaN(parsed) && parsed.toISOString().slice(0,10) === dateStr;
+        });
+        if (relapsesOnDate.length === 0) return;
+        let msg = `Срывы ${dateStr}:\n`;
+        relapsesOnDate.forEach((r, i) => { msg += `${i+1}. Триггер: ${r.trigger}\n   Как избегать: ${r.prevention}\n`; });
+        alert(msg);
+    }
+    
+    const urgeExercises = [
+        { name: "Сёрфинг на волне тяги", description: "Сядь удобно, закрой глаза и сфокусируйся на физическом ощущении тяги в теле. Где оно? Жар в груди? Напряжение в челюсти? Просто наблюдай за ним как сторонний наблюдатель. Обычно волна нарастает 5-10 минут, а затем спадает. Поставь таймер на 10 минут и не действуй — просто наблюдай. Тяга не может длиться вечно." },
+        { name: "5-4-3-2-1 заземление", description: "Назови вслух: 5 предметов, которые ты видишь; 4 звука, которые слышишь; 3 тактильных ощущения (например, рубашка на коже); 2 запаха; 1 вкус (или сделай глоток воды). Это переключает мозг с внутреннего возбуждения на внешнее окружение." },
+        { name: "Физиологический вздох", description: "Сделай два коротких вдоха через нос (без выдоха между ними), а затем один длинный медленный выдох через рот. Повтори 5-10 раз. Это быстро снижает частоту сердечных сокращений и уровень кортизола, так как имитирует естественный механизм успокоения лёгких." },
+        { name: "Холодный триггер", description: "Умой лицо ледяной водой или подержи запястья под холодной водой 30-60 секунд. Холод активирует блуждающий нерв и переключает нервную систему из симпатического (возбуждение) в парасимпатический режим (расслабление)." },
+        { name: "Правило 10 минут", description: "Скажи себе: «Я подожду 10 минут, а потом посмотрю, хочу ли я всё ещё этого». За это время займись чем-то отвлекающим (отожмись, выйди на балкон, позвони другу). Через 10 минут пик тяги почти всегда проходит." },
+        { name: "ТОСТ (тело-обстановка-связь-трата)", description: "Тело: проверь напряжение, сделай вдох. Обстановка: если ты один — выйди в другую комнату или на улицу. Связь: напиши или позвони поддерживающему человеку. Трата: направь энергию в физическое действие (приседания, прогулка)." },
+        { name: "Визуализация последствий", description: "Закрой глаза и представь в деталях, что произойдёт, если ты поддашься: чувство пустоты, стыд, потеря энергии, откат в прогрессе. А затем представь, как ты проходишь через это испытание и чувствуешь гордость. Контраст помогает префронтальной коре взять верх." }
+    ];
+    const neuroExercises = [
+        { name: "Двойное N-back", description: "Игра для тренировки рабочей памяти и увеличения плотности дофаминовых рецепторов. Запоминай одновременно позицию и звук. Бесплатные версии есть в интернете. 15-20 минут в день улучшают когнитивный контроль и уменьшают импульсивность." },
+        { name: "Зеркальное письмо", description: "Пиши текст или буквы левой рукой (если ты правша) в зеркальном отражении. Это создаёт новые синаптические связи между полушариями и улучшает тормозной контроль." },
+        { name: "Обучение новому навыку", description: "Изучай язык, игру на музыкальном инструменте, жонглирование, танцы. Любое новое сложное занятие стимулирует выработку BDNF (фактор роста нейронов) и ускоряет восстановление после зависимости." },
+        { name: "Медитация осознанности (15-20 мин)", description: "Увеличивает объём серого вещества в префронтальной коре и островковой доле. Лучшая нейропластическая практика для укрепления воли. Используй приложение (например, Insight Timer) или просто сфокусируйся на дыхании." },
+        { name: "Физическая активность (аэробная)", description: "Бег, плавание, быстрая ходьба 30-45 минут повышают уровень BDNF и способствуют нейрогенезу в гиппокампе. Выполняй минимум 4 раза в неделю." },
+        { name: "Практика благодарности", description: "Каждый вечер записывай 3 вещи, за которые ты благодарен. Это перестраивает нейронные сети на позитивное восприятие, уменьшая активность миндалевидного тела (центра страха)." },
+        { name: "Осознанное питание", description: "Во время еды убери телефон, медленно жуй, сосредоточься на вкусе и текстуре. Тренирует способность получать награду от обычных сенсорных переживаний, восстанавливая дофаминовую систему." }
+    ];
+    
+    function getTodayKey() { return new Date().toISOString().slice(0,10); }
+    function getCurrentUrgeExercise() {
+        const today = getTodayKey();
+        const stored = localStorage.getItem('daily_urge_exercise');
+        if (stored) {
+            try {
+                const data = JSON.parse(stored);
+                if (data.date === today) return data.exercise;
+            } catch(e) {}
+        }
+        const randomIndex = Math.floor(Math.random() * urgeExercises.length);
+        const exercise = urgeExercises[randomIndex];
+        localStorage.setItem('daily_urge_exercise', JSON.stringify({ date: today, exercise: exercise }));
+        return exercise;
+    }
+    function getCurrentNeuroExercise() {
+        const today = getTodayKey();
+        const stored = localStorage.getItem('daily_neuro_exercise');
+        if (stored) {
+            try {
+                const data = JSON.parse(stored);
+                if (data.date === today) return data.exercise;
+            } catch(e) {}
+        }
+        const randomIndex = Math.floor(Math.random() * neuroExercises.length);
+        const exercise = neuroExercises[randomIndex];
+        localStorage.setItem('daily_neuro_exercise', JSON.stringify({ date: today, exercise: exercise }));
+        return exercise;
+    }
+    function refreshUrgeExercise() {
+        const today = getTodayKey();
+        const randomIndex = Math.floor(Math.random() * urgeExercises.length);
+        const exercise = urgeExercises[randomIndex];
+        localStorage.setItem('daily_urge_exercise', JSON.stringify({ date: today, exercise: exercise }));
+        renderDailyUrgeExercise();
+    }
+    function refreshNeuroExercise() {
+        const today = getTodayKey();
+        const randomIndex = Math.floor(Math.random() * neuroExercises.length);
+        const exercise = neuroExercises[randomIndex];
+        localStorage.setItem('daily_neuro_exercise', JSON.stringify({ date: today, exercise: exercise }));
+        renderDailyNeuroExercise();
+    }
+    function renderDailyUrgeExercise() {
+        const container = document.getElementById('daily-urge-exercise');
+        if (!container) return;
+        const ex = getCurrentUrgeExercise();
+        container.innerHTML = `
+            <div class="exercise-item">
+                <div class="exercise-title">
+                    <span>🔥 ${ex.name}</span>
+                    <button class="how-btn" data-urge="detail">Как</button>
+                </div>
+                <div id="detail_urge_daily" class="detail-text hidden">${escapeHtml(ex.description)}</div>
+            </div>
+        `;
+        const btn = container.querySelector('.how-btn');
+        if (btn) {
+            btn.addEventListener('click', () => {
+                const detail = document.getElementById('detail_urge_daily');
+                if (detail) detail.classList.toggle('hidden');
+            });
+        }
+    }
+    function renderDailyNeuroExercise() {
+        const container = document.getElementById('daily-neuro-exercise');
+        if (!container) return;
+        const ex = getCurrentNeuroExercise();
+        container.innerHTML = `
+            <div class="exercise-item">
+                <div class="exercise-title">
+                    <span>🧠 ${ex.name}</span>
+                    <button class="how-btn" data-neuro="detail">Как</button>
+                </div>
+                <div id="detail_neuro_daily" class="detail-text hidden">${escapeHtml(ex.description)}</div>
+            </div>
+        `;
+        const btn = container.querySelector('.how-btn');
+        if (btn) {
+            btn.addEventListener('click', () => {
+                const detail = document.getElementById('detail_neuro_daily');
+                if (detail) detail.classList.toggle('hidden');
+            });
+        }
+    }
+    
+    const dailyPlanData = {};
+    for (let i = 1; i <= 180; i++) {
+        if (!dailyPlanData[i]) {
+            dailyPlanData[i] = {
+                utro: ["Медитация 10-15 мин", "Утренние страницы", "Контрастный душ"],
+                den: ["Физическая активность 45 мин", "Чтение книги", "Практика осознанности"],
+                vecher: ["Анализ триггеров", "Дыхательная практика", "Подготовка ко сну"],
+                urge: "Urge surfing (10–20 мин наблюдения) → смени обстановку → позвони партнёру → 20 отжиманий",
+                neuro: "Физиологический вздох: двойной вдох через нос + медленный выдох.",
+                quote: "«Между стимулом и реакцией есть промежуток. В нем лежит наша свобода».",
+                people: dailyPeopleMessages[i-1] || "Каждый день — битва. Продолжай, воин."
+            };
+        }
+    }
+    
+    function updateProgress() {
+        let days = getCurrentDays();
+        let globalPct = Math.min(100, (days/globalTargetDays)*100);
+        let circMax = 150.8;
+        document.getElementById('global-progress-circle').style.strokeDashoffset = circMax - (globalPct/100)*circMax;
+        document.getElementById('global-days-label').innerHTML = `${days}/${globalTargetDays}<span>общая</span>`;
+        let currentRank="Новобранец", nextMilestone=5, prevMilestone=0;
+        for(let m of milestones){ if(days>=m) currentRank=rankMap[m]; else { nextMilestone=m; break; } }
+        prevMilestone = milestones.filter(m=>m<=days).pop()||0;
+        let segLen = nextMilestone-prevMilestone;
+        let pct = Math.min(100, ((days-prevMilestone)/segLen)*100);
+        document.getElementById('milestone-progress-circle').style.strokeDashoffset = circMax - (pct/100)*circMax;
+        document.getElementById('milestone-days-label').innerHTML = `${days-prevMilestone}/${nextMilestone}<span>до звания</span>`;
+        document.getElementById('rank-title').innerHTML = currentRank;
+        document.getElementById('milestone-rank-badge').innerHTML = `🎖️ ${rankMap[nextMilestone]||"Маршал"}: ${nextMilestone}д`;
+        let diff = Date.now()-startDate;
+        let hours = Math.floor((diff%86400000)/3600000);
+        let mins = Math.floor((diff%3600000)/60000);
+        document.getElementById('live-timer-clock').innerText = `${days}д:${hours.toString().padStart(2,'0')}ч:${mins.toString().padStart(2,'0')}м`;
+        let dayNum = days+1;
+        let data = dailyPlanData[dayNum];
+        if (data) {
+            document.getElementById('day-quote').innerHTML = data.quote.replace(/\n/g,'<br>');
+            document.getElementById('people-experience-box').innerHTML = `📢 День ${dayNum}: ${data.people}`;
+        } else {
+            document.getElementById('day-quote').innerHTML = "«Между стимулом и реакцией есть промежуток. В нем лежит наша свобода».";
+            document.getElementById('people-experience-box').innerHTML = `📢 День ${dayNum}: Каждый день — битва. Продолжай, воин.`;
+        }
+        updateDailyPlan(dayNum);
+    }
+    
+    function updateDailyPlan(days) {
+        let data = dailyPlanData[days];
+        if (!data) {
+            let key='phase1'; if(days>=15&&days<=30) key='phase2'; else if(days>=31&&days<=60) key='phase3'; else if(days>=61&&days<=90) key='phase4'; else if(days>=91&&days<=135) key='phase5'; else if(days>=136) key='phase6';
+            let p = dailyPlansDB[key] || { utro:["Медитация"], den:["Прогулка"], vecher:["Дневник"] };
+            document.getElementById('current-day-badge').innerHTML = `День ${days}`;
+            document.getElementById('daily-phase-badge').innerHTML = p.name;
+            document.getElementById('plan-quote-text').innerHTML = "";
+            function renderList(blockId, items, blockName) {
+                const list = document.getElementById(blockId);
+                if (!list) return;
+                list.innerHTML = '';
+                items.forEach((item, idx) => {
+                    const checked = loadCheckboxState(days, blockName, idx);
+                    const li = document.createElement('li');
+                    const cb = document.createElement('input');
+                    cb.type = 'checkbox';
+                    cb.checked = checked;
+                    cb.addEventListener('change', (e) => saveCheckboxState(days, blockName, idx, e.target.checked));
+                    const label = document.createElement('label');
+                    label.textContent = item;
+                    li.appendChild(cb);
+                    li.appendChild(label);
+                    list.appendChild(li);
+                });
+            }
+            renderList('plan-utro-list', p.utro, 'utro');
+            renderList('plan-den-list', p.den, 'den');
+            renderList('plan-vecher-list', p.vecher, 'vecher');
+            const morningItems = ["Телефон в другой комнате", "Вода + 10 прыжков", "Дыхание 4-7-8"];
+            renderList('morning-protocol-list', morningItems, 'morning');
+            return;
+        }
+        document.getElementById('current-day-badge').innerHTML = `День ${days}`;
+        document.getElementById('daily-phase-badge').innerHTML = "Ежедневный план";
+        document.getElementById('plan-quote-text').innerHTML = "";
+        function renderList(blockId, items, blockName) {
+            const list = document.getElementById(blockId);
+            if (!list) return;
+            list.innerHTML = '';
+            items.forEach((item, idx) => {
+                const checked = loadCheckboxState(days, blockName, idx);
+                const li = document.createElement('li');
+                const cb = document.createElement('input');
+                cb.type = 'checkbox';
+                cb.checked = checked;
+                cb.addEventListener('change', (e) => saveCheckboxState(days, blockName, idx, e.target.checked));
+                const label = document.createElement('label');
+                label.textContent = item;
+                li.appendChild(cb);
+                li.appendChild(label);
+                list.appendChild(li);
+            });
+        }
+        renderList('plan-utro-list', data.utro, 'utro');
+        renderList('plan-den-list', data.den, 'den');
+        renderList('plan-vecher-list', data.vecher, 'vecher');
+        const morningItems = ["Телефон в другой комнате", "Вода + 10 прыжков", "Дыхание 4-7-8"];
+        renderList('morning-protocol-list', morningItems, 'morning');
+    }
+    
+    function saveCheckboxState(day, block, index, checked) { localStorage.setItem(`plan_check_${day}_${block}_${index}`, checked ? '1' : '0'); }
+    function loadCheckboxState(day, block, index) { return localStorage.getItem(`plan_check_${day}_${block}_${index}`) === '1'; }
+    
+    function addKnowledgeItem(cat) { 
+        let input, arr; 
+        if(cat==='stories'){input=document.getElementById('new-story-text');arr=dbStories;} 
+        else if(cat==='hacks'){input=document.getElementById('new-hack-text');arr=dbHacks;} 
+        else if(cat==='triggers'){input=document.getElementById('new-trigger-text');arr=dbTriggers;} 
+        else if(cat==='reasons'){input=document.getElementById('new-reason-text');arr=dbReasons;} 
+        else return; 
+        let txt=input.value.trim(); 
+        if(txt){arr.push({id:Date.now(),text:txt,enabled:true}); saveAll(); renderAllKnowledgeLists(); refreshRandom(); input.value='';} 
+    }
+    function toggleKnowledgeItem(cat,id,en){ 
+        let arr; 
+        if(cat==='stories')arr=dbStories; 
+        else if(cat==='hacks')arr=dbHacks; 
+        else if(cat==='triggers')arr=dbTriggers; 
+        else arr=dbReasons; 
+        let it=arr.find(i=>i.id==id); 
+        if(it){it.enabled=en; saveAll(); renderAllKnowledgeLists(); refreshRandom();} 
+    }
+    function deleteKnowledgeItem(cat,id){ 
+        let arr; 
+        if(cat==='stories')arr=dbStories; 
+        else if(cat==='hacks')arr=dbHacks; 
+        else if(cat==='triggers')arr=dbTriggers; 
+        else arr=dbReasons; 
+        let idx=arr.findIndex(i=>i.id==id); 
+        if(idx!==-1){arr.splice(idx,1); saveAll(); renderAllKnowledgeLists(); refreshRandom();} 
+    }
+    function renderKnowledgeList(cat,arr,contId){ 
+        let cont=document.getElementById(contId); 
+        if(!cont) return; 
+        if(!arr.length){cont.innerHTML='<div class="multi-entry-item">Нет записей</div>';return;} 
+        cont.innerHTML=arr.map(it=>`<div class="knowledge-item"><div class="knowledge-item-text">${escapeHtml(it.text)}</div><div class="knowledge-item-actions"><label style="display:flex;align-items:center;gap:4px;font-size:11px;"><input type="checkbox" ${it.enabled?'checked':''} onchange="toggleKnowledgeItem('${cat}',${it.id},this.checked)"> Показывать</label><button class="btn-icon delete-btn" onclick="deleteKnowledgeItem('${cat}',${it.id})">🗑️</button></div></div>`).join(''); 
+    }
+    function renderAllKnowledgeLists(){ 
+        renderKnowledgeList('stories',dbStories,'knowledge-stories-list'); 
+        renderKnowledgeList('hacks',dbHacks,'knowledge-hacks-list'); 
+        renderKnowledgeList('triggers',dbTriggers,'knowledge-triggers-list'); 
+        renderKnowledgeList('reasons',dbReasons,'knowledge-reasons-list');
+        renderSupplementsList();
+    }
+    function getEnabled(arr){ return arr.filter(i=>i.enabled); }
+    function getRandomItems(arr,n){ let sh=[...arr]; for(let i=sh.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[sh[i],sh[j]]=[sh[j],sh[i]];} return sh.slice(0,n); }
+    function renderRandomStories(){ let items=getRandomItems(getEnabled(dbStories),3); document.getElementById('stories-list').innerHTML=items.map(s=>`<div class="multi-entry-item">📖 ${escapeHtml(s.text)}</div>`).join(''); }
+    function renderRandomHacks(){ let items=getRandomItems(getEnabled(dbHacks),3); document.getElementById('hacks-list').innerHTML=items.map(h=>`<div class="multi-entry-item">🧠 ${escapeHtml(h.text)}</div>`).join(''); }
+    function renderRandomTriggers(){ let items=getRandomItems(getEnabled(dbTriggers),3); document.getElementById('triggers-list').innerHTML=items.map(t=>`<div class="multi-entry-item">⚠️ ${escapeHtml(t.text)}</div>`).join(''); }
+    function renderRandomReasons(){ let items=getRandomItems(getEnabled(dbReasons),3); document.getElementById('reasons-list').innerHTML=items.map(r=>`<div class="multi-entry-item">🔥 ${escapeHtml(r.text)}</div>`).join(''); }
+    function refreshRandom(){ renderRandomStories(); renderRandomHacks(); renderRandomTriggers(); renderRandomReasons(); }
+    function escapeHtml(str){ return str.replace(/[&<>]/g,function(m){ if(m==='&') return '&amp;'; if(m==='<') return '&lt;'; if(m==='>') return '&gt;'; return m;}); }
+    function toggleCategory(cat){ 
+        let body=document.getElementById(`${cat}-body`); 
+        let icon=body?.parentElement?.querySelector('.knowledge-header .collapse-icon'); 
+        if(!body) return; 
+        let isColl=body.classList.contains('collapsed'); 
+        if(isColl){ body.classList.remove('collapsed'); if(icon) icon.classList.remove('collapsed'); localStorage.setItem(`kb_collapsed_${cat}`,'false'); } 
+        else { body.classList.add('collapsed'); if(icon) icon.classList.add('collapsed'); localStorage.setItem(`kb_collapsed_${cat}`,'true'); } 
+    }
+    function loadCategoryStates(){ 
+        ['stories','hacks','triggers','reasons','supplements'].forEach(cat=>{ 
+            let body=document.getElementById(`${cat}-body`); 
+            let icon=body?.parentElement?.querySelector('.knowledge-header .collapse-icon'); 
+            let saved=localStorage.getItem(`kb_collapsed_${cat}`); 
+            if(saved==='true'){ if(body) body.classList.add('collapsed'); if(icon) icon.classList.add('collapsed'); } 
+            else { if(body) body.classList.remove('collapsed'); if(icon) icon.classList.remove('collapsed'); } 
+        }); 
+    }
+    
+    let breatheInterval=null, audioCtx=null, medInterval=null, medTimeLeft=300, medDuration=300, medOscL=null, medOscR=null;
+    function formatTime(secs){ let m=Math.floor(secs/60).toString().padStart(2,'0'); let s=(secs%60).toString().padStart(2,'0'); return `${m}:${s}`; }
+    function setMedTime(minutes,btn){ if(medInterval) return; document.querySelectorAll('#tab-just-breathe .btn-preset-pill').forEach(b=>b.classList.remove('active')); btn.classList.add('active'); medDuration=minutes*60; medTimeLeft=medDuration; document.getElementById('med-main-clock').innerText=`${minutes.toString().padStart(2,'0')}:00`; }
+    function toggleMeditation(){ let btn=document.getElementById('med-main-btn'); if(medInterval){ clearInterval(medInterval); medInterval=null; stopBinauralBeats(); btn.innerText="Продолжить"; } else { btn.innerText="Пауза"; startBinauralBeats(); medInterval=setInterval(()=>{ medTimeLeft--; document.getElementById('med-main-clock').innerText=formatTime(medTimeLeft); if(medTimeLeft<=0){ clearInterval(medInterval); medInterval=null; stopBinauralBeats(); btn.innerText="Завершено 🎉"; } },1000); } }
+    function startBinauralBeats(){ try{ audioCtx=new(window.AudioContext||window.webkitAudioContext)(); medOscL=audioCtx.createOscillator(); medOscL.frequency.value=150; medOscR=audioCtx.createOscillator(); medOscR.frequency.value=156; let g=audioCtx.createGain(); g.gain.setValueAtTime(0.03,audioCtx.currentTime); medOscL.connect(g); medOscR.connect(g); g.connect(audioCtx.destination); medOscL.start(); medOscR.start(); } catch(e){} }
+    function stopBinauralBeats(){ if(medOscL){ try{medOscL.stop();}catch(e){} medOscL=null; } if(medOscR){ try{medOscR.stop();}catch(e){} medOscR=null; } }
+    function startBreathingPractice(type,idSuffix){ 
+        if(breatheInterval){ clearInterval(breatheInterval); breatheInterval=null; stopAudio(); resetBreatheUI(); return; } 
+        let timeSelectMap={'sigh':'time-select-sigh','478':'time-select-478','box':'time-select-box'}; 
+        let totalSecondsLeft=parseInt(document.getElementById(timeSelectMap[type]).value); 
+        let stateText=document.getElementById(`state-text-${idSuffix}`), ringFill=document.getElementById(`ring-fill-${idSuffix}`), ringOuter=document.getElementById(`ring-outer-${idSuffix}`), clock=document.getElementById(`clock-${idSuffix}`), btn=document.getElementById(`btn-breathe-${idSuffix}`); 
+        btn.innerText="Стоп"; 
+        let cycleSeconds=0; 
+        breatheInterval=setInterval(()=>{ 
+            totalSecondsLeft--; 
+            cycleSeconds++; 
+            clock.innerText=formatTime(totalSecondsLeft); 
+            if(type==='sigh'){ 
+                let rem=cycleSeconds%6; 
+                if(rem<=2){ stateText.innerText="Вдох"; ringFill.style.transform="scale(1.3)"; playTone(260); } 
+                else if(rem===3){ stateText.innerText="До-вдох!"; ringFill.style.transform="scale(1.5)"; playTone(310); } 
+                else { stateText.innerText="Выдох"; ringFill.style.transform="scale(0.9)"; playTone(190); } 
+            } else if(type==='478'){ 
+                let rem=cycleSeconds%19; 
+                if(rem<=4){ stateText.innerText="Вдох (4с)"; ringFill.style.transform=`scale(${1+(rem/4)*0.4})`; playTone(220); } 
+                else if(rem<=11){ stateText.innerText="Задержка"; ringFill.style.transform="scale(1.4)"; } 
+                else { stateText.innerText="Выдох"; let prg=(rem-11)/8; ringFill.style.transform=`scale(${1.4-prg*0.5})`; playTone(160); } 
+            } else if(type==='box'){ 
+                let rem=cycleSeconds%16; 
+                if(rem<=3){ stateText.innerText="Вдох (4с)"; ringFill.style.transform=`scale(${1+(rem/3)*0.4})`; playTone(220); } 
+                else if(rem<=7){ stateText.innerText="Задержка (4с)"; ringFill.style.transform="scale(1.4)"; } 
+                else if(rem<=11){ stateText.innerText="Выдох (4с)"; let prg=(rem-7)/4; ringFill.style.transform=`scale(${1.4-prg*0.4})`; playTone(160); } 
+                else { stateText.innerText="Задержка (4с)"; ringFill.style.transform="scale(1)"; } 
+            } 
+            ringOuter.style.transform=`rotate(${cycleSeconds*22}deg)`; 
+            if(totalSecondsLeft<=0){ clearInterval(breatheInterval); breatheInterval=null; stopAudio(); resetBreatheUI(); alert("Практика завершена!"); } 
+        },1000); 
+    }
+    function resetBreatheUI(){ ['sigh','478','box','music'].forEach(i=>{ let btn=document.getElementById(`btn-breathe-${i}`); if(btn) btn.innerText="Старт"; let st=document.getElementById(`state-text-${i}`); if(st) st.innerText="Готов"; let fill=document.getElementById(`ring-fill-${i}`); if(fill) fill.style.transform="scale(1)"; let tSel=document.getElementById(`time-select-${i}`); if(tSel) document.getElementById(`clock-${i}`).innerText=formatTime(parseInt(tSel.value)); }); }
+    function playTone(freq){ if(!audioCtx) return; try{ let osc=audioCtx.createOscillator(); let g=audioCtx.createGain(); osc.frequency.setValueAtTime(freq,audioCtx.currentTime); g.gain.setValueAtTime(0.012,audioCtx.currentTime); g.gain.exponentialRampToValueAtTime(0.001,audioCtx.currentTime+0.5); osc.connect(g); g.connect(audioCtx.destination); osc.start(); osc.stop(audioCtx.currentTime+0.5); } catch(e){} }
+    function stopAudio(){ if(audioCtx){ try{audioCtx.close();}catch(e){} audioCtx=null; } }
+    
+    let musicInterval = null, musicTotalSeconds = 300;
+    function toggleMusicTherapy() {
+        if (musicInterval) { clearInterval(musicInterval); musicInterval = null; stopMusicTherapyBeats(); resetMusicUI(); return; }
+        const select = document.getElementById('time-select-music');
+        musicTotalSeconds = parseInt(select.value);
+        const clock = document.getElementById('clock-music');
+        const btn = document.getElementById('btn-breathe-music');
+        btn.innerText = "Стоп";
+        startMusicTherapyBeats();
+        musicInterval = setInterval(() => { musicTotalSeconds--; clock.innerText = formatTime(musicTotalSeconds); if (musicTotalSeconds <= 0) { clearInterval(musicInterval); musicInterval = null; stopMusicTherapyBeats(); btn.innerText = "Старт"; clock.innerText = formatTime(parseInt(select.value)); alert("Музыкальная перепрошивка завершена!"); } }, 1000);
+    }
+    function startMusicTherapyBeats() {
+        try {
+            if (audioCtx && audioCtx.state !== 'closed') { try { audioCtx.close(); } catch(e) {} }
+            audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+            const oscL = audioCtx.createOscillator();
+            const oscR = audioCtx.createOscillator();
+            oscL.frequency.value = 200;
+            oscR.frequency.value = 204;
+            const gain = audioCtx.createGain();
+            gain.gain.setValueAtTime(0.02, audioCtx.currentTime);
+            oscL.connect(gain);
+            oscR.connect(gain);
+            gain.connect(audioCtx.destination);
+            oscL.start();
+            oscR.start();
+            window.musicOscL = oscL;
+            window.musicOscR = oscR;
+        } catch(e) {}
+    }
+    function stopMusicTherapyBeats() {
+        if (window.musicOscL) { try { window.musicOscL.stop(); } catch(e) {} window.musicOscL = null; }
+        if (window.musicOscR) { try { window.musicOscR.stop(); } catch(e) {} window.musicOscR = null; }
+        if (audioCtx) { try { audioCtx.close(); } catch(e) {} audioCtx = null; }
+    }
+    function resetMusicUI() {
+        const btn = document.getElementById('btn-breathe-music');
+        const select = document.getElementById('time-select-music');
+        const clock = document.getElementById('clock-music');
+        if (btn) btn.innerText = "Старт";
+        if (clock && select) clock.innerText = formatTime(parseInt(select.value));
+        const stateText = document.getElementById('state-text-music');
+        if (stateText) stateText.innerText = "Готов";
+        const ringFill = document.getElementById('ring-fill-music');
+        if (ringFill) ringFill.style.transform = "scale(1)";
+    }
+    
+    let chatHistory = JSON.parse(localStorage.getItem('f_chat_history')) || [];
+    function saveChatHistory(){ localStorage.setItem('f_chat_history',JSON.stringify(chatHistory)); renderChatHistoryList(); }
+    function renderChatHistoryList(){ let container=document.getElementById('chat-history-list'); if(!container) return; container.innerHTML=chatHistory.slice().reverse().slice(0,15).map((msg,idx)=>`<div class="history-item" onclick="loadChatMessage(${chatHistory.length-1-idx})">💬 ${msg.length>40?msg.substring(0,40)+'…':msg}</div>`).join(''); if(chatHistory.length===0) container.innerHTML='<div style="font-size:11px; color:var(--text-muted);">Нет сохранённых бесед</div>'; }
+    function loadChatMessage(idx){ let msg=chatHistory[idx]; if(msg){ document.getElementById('chat-user-input').value=msg; sendChatMessage(true); } }
+    function clearChatHistory(){ chatHistory=[]; saveChatHistory(); document.getElementById('chat-messages-box').innerHTML=`<div class="message bot"><div class="message-avatar">🤖</div><div class="message-bubble">Привет. Я здесь, чтобы поддержать тебя на пути к свободе. Расскажи, что у тебя на душе. (История очищена)</div></div>`; }
+    const aiPrompts = ["Я понимаю, что тебе сейчас непросто. Твой мозг перестраивается, и тяга — это нормально. Сделай глубокий вдох. Что именно вызвало эти мысли?","Эта тяга — не ты. Это просто нейрохимическая волна. Понаблюдай за ней со стороны. Она придёт и уйдёт. Какая у тебя главная цель на сегодня?","Я слышу тебя. Усталость, одиночество, стресс — всё это триггеры. Давай примем эмоцию без борьбы. Ты готов прямо сейчас встать, выпить воды и сменить обстановку на 5 минут?","Отличная работа, что ты написал сюда. Это уже победа префронтальной коры! Дискомфорт — это ощущение того, как твоя воля становится сильнее. Что мы можем сделать прямо сейчас?"];
+    function sendChatMessage(noSave=false){ let inp=document.getElementById('chat-user-input'), msg=inp.value.trim(); if(!msg) return; let box=document.getElementById('chat-messages-box'); box.innerHTML+=`<div class="message user"><div class="message-avatar">👤</div><div class="message-bubble">${escapeHtml(msg)}</div></div>`; if(!noSave){ chatHistory.push(msg); saveChatHistory(); } inp.value=''; box.scrollTop=box.scrollHeight; setTimeout(()=>{ let reply=aiPrompts[Math.floor(Math.random()*aiPrompts.length)]; box.innerHTML+=`<div class="message bot"><div class="message-avatar">🤖</div><div class="message-bubble">${reply}</div></div>`; box.scrollTop=box.scrollHeight; },500); }
+    
+    let startDate = localStorage.getItem('f_start_date') ? new Date(localStorage.getItem('f_start_date')) : new Date();
+    let globalTargetDays = parseInt(localStorage.getItem('f_global_target_days')) || 180;
+    let relapseCount = 0, lastRelapseTime = null;
+    const milestones = [5,10,15,30,45,60,75,90,100,125,150,180];
+    const rankMap = {5:"Рядовой",10:"Ефрейтор",15:"Сержант",30:"Лейтенант",45:"Капитан",60:"Майор",75:"Подполковник",90:"Полковник",100:"Генерал-майор",125:"Генерал-лейтенант",150:"Генерал-полковник",180:"Маршал"};
+    function getCurrentDays(){ return Math.max(0, Math.floor((new Date() - startDate) / (1000*3600*24))); }
+    function confirmRelapseWithData(){
+        let trigger = document.getElementById('relapse-trigger').value.trim();
+        let prevention = document.getElementById('relapse-prevention').value.trim();
+        if (!trigger) { alert('Пожалуйста, укажите триггер срыва.'); return; }
+        if (!prevention) { alert('Пожалуйста, опишите, как вы будете избегать этого в будущем.'); return; }
+        let now = new Date();
+        let cur = getCurrentDays();
+        relapseHistory.push({ date: now.toLocaleString(), trigger: trigger, prevention: prevention });
+        saveRelapseHistory();
+        if(lastRelapseTime && (now-lastRelapseTime)<72*3600*1000) relapseCount++; else relapseCount=1;
+        lastRelapseTime=now;
+        let newStart;
+        if(relapseCount>=3){ let nd=Math.max(0,cur-20); newStart=new Date(Date.now()-nd*86400000); }
+        else{
+            if(cur<10) newStart=new Date();
+            else if(cur<20) newStart=new Date(Date.now()-10*86400000);
+            else if(cur<30) newStart=new Date(Date.now()-20*86400000);
+            else if(cur<45) newStart=new Date(Date.now()-30*86400000);
+            else if(cur<60) newStart=new Date(Date.now()-45*86400000);
+            else if(cur<75) newStart=new Date(Date.now()-60*86400000);
+            else if(cur<90) newStart=new Date(Date.now()-75*86400000);
+            else if(cur<100) newStart=new Date(Date.now()-90*86400000);
+            else if(cur<125) newStart=new Date(Date.now()-100*86400000);
+            else if(cur<150) newStart=new Date(Date.now()-125*86400000);
+            else if(cur<180) newStart=new Date(Date.now()-150*86400000);
+            else newStart=new Date(Date.now()-170*86400000);
+        }
+        startDate=newStart;
+        localStorage.setItem('f_start_date',startDate.toISOString());
+        closeRelapseModal();
+        updateProgress();
+        document.getElementById('relapse-trigger').value = '';
+        document.getElementById('relapse-prevention').value = '';
+        alert('Срыв зафиксирован. Прогресс скорректирован.');
+    }
+    function changeGlobalTarget(v){ globalTargetDays=parseInt(v); localStorage.setItem('f_global_target_days',globalTargetDays); updateProgress(); }
+    function openRelapseModal(){ document.getElementById('relapse-modal').style.display='flex'; }
+    function closeRelapseModal(){ document.getElementById('relapse-modal').style.display='none'; }
+    function openSos() { const modal = document.getElementById('sos-modal'); modal.style.display = 'flex'; setTimeout(() => modal.classList.add('show'), 10); }
+    function closeSos() { const modal = document.getElementById('sos-modal'); modal.classList.remove('show'); setTimeout(() => modal.style.display = 'none', 200); }
+    function goToBreatheFromSos() { const breatheTabBtn = document.querySelector('.tab-btn[onclick*="just-breathe"]'); if (breatheTabBtn) { breatheTabBtn.click(); } else { switchTab('just-breathe', document.querySelector('.tab-btn:nth-child(3)')); } closeSos(); setTimeout(() => { document.querySelector('.breathe-grid')?.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 300); }
+    function saveDiary(){ alert("Метрики сохранены."); }
+    function updateSliderVal(t){ document.getElementById(`val-${t}`).innerText=document.getElementById(`slide-${t}`).value; }
+    function requestNotificationPermission(){ if("Notification"in window) Notification.requestPermission().then(p=>{if(p==="granted") new Notification("Щит воли",{body:"Уведомления активны"});}); else alert("Нет поддержки"); }
+    function switchTab(tabId,btn){ document.querySelectorAll('.tab-content').forEach(t=>t.classList.remove('active')); document.querySelectorAll('.tab-btn').forEach(b=>b.classList.remove('active')); document.getElementById(`tab-${tabId}`).classList.add('active'); btn.classList.add('active'); }
+    function switchSubTab(sub){ document.querySelectorAll('#tab-help-yourself .sub-panel').forEach(p=>p.classList.remove('active')); document.querySelectorAll('#tab-help-yourself .sub-tab-btn').forEach(b=>b.classList.remove('active')); document.getElementById(`panel-sub-${sub}`).classList.add('active'); document.querySelector(`[onclick="switchSubTab('${sub}')"]`).classList.add('active'); }
+    function toggleDailyPlan(){ document.getElementById('daily-plan-content').classList.toggle('hidden'); }
+    const dailyPlansDB = { phase1:{ name:"Детокс", utro:["Холодный душ","Медитация"], den:["Прогулка"], vecher:["3 триггера"] }, phase2:{ name:"Осознание", utro:["Медитация 10-15 мин"], den:["Журнал триггеров"], vecher:["4-7-8"] }, phase3:{ name:"Перестройка", utro:["Медитация 15-20 мин"], den:["КПТ искажения"], vecher:["Обзор"] }, phase4:{ name:"Глубинная работа", utro:["Медитация 20 мин"], den:["ACT сессия"], vecher:["Письмо себе"] }, phase5:{ name:"Идентичность", utro:["Медитация 20-30 мин"], den:["Менторство"], vecher:["Ревизия ценностей"] }, phase6:{ name:"Свобода", utro:["Медитация"], den:["Волонтёрство"], vecher:["Планирование"] } };
+    
+    let customNutrients=JSON.parse(localStorage.getItem('f_custom_nutrients'))||[];
+    function renderNutrients(){ let c=document.getElementById('active-nutrients-list'); c.innerHTML=customNutrients.map((n,i)=>`<label class="checkbox-container"><input type="checkbox" ${n.checked?'checked':''} onchange="toggleNutrient(${i})"><div class="custom-checkbox"></div><div><strong>${n.name}</strong> — ${n.dose}</div></label>`).join(''); }
+    function toggleNutrient(i){ customNutrients[i].checked=!customNutrients[i].checked; localStorage.setItem('f_custom_nutrients',JSON.stringify(customNutrients)); renderNutrients(); }
+    function initDatePicker(){ let dt=new Date(startDate); document.getElementById('start-date-picker').value=dt.toISOString().split('T')[0]; document.getElementById('start-time-picker').value=dt.toTimeString().slice(0,8); document.getElementById('start-date-picker').addEventListener('change',(e)=>{ let[y,m,d]=e.target.value.split('-'); let time=document.getElementById('start-time-picker').value.split(':'); let nd=new Date(y,m-1,d,time[0]||0,time[1]||0,time[2]||0); startDate=nd; localStorage.setItem('f_start_date',startDate.toISOString()); updateProgress(); }); document.getElementById('start-time-picker').addEventListener('change',(e)=>{ let[hh,mm,ss]=e.target.value.split(':'); let cur=startDate; cur.setHours(hh||0,mm||0,ss||0); startDate=cur; localStorage.setItem('f_start_date',startDate.toISOString()); updateProgress(); }); }
+    
+    const motivationImages = [
+        "https://i.postimg.cc/Kzqy4GKm/0E95B869-ACDF-41A8-BB44-BB7C89AB2233.jpg",
+        "https://i.postimg.cc/LXCMh9qq/13B8632A-1285-4513-AC78-168D9B55BA4D.jpg",
+        "https://i.postimg.cc/RFszqS3M/1E5E297A-16DF-4B43-9E6D-272BF177A1B9.jpg",
+        "https://i.postimg.cc/rmnLzVd4/29D5D73F-DC81-4D74-865F-E1BB80DB3DB7.jpg",
+        "https://i.postimg.cc/4dLTnfK4/2D29B0CC-6EBB-4BF8-A937-C4003F2BCF83.jpg",
+        "https://i.postimg.cc/pTGtyW9F/32BE2203-EDBB-42EC-AFC6-BF99C738CAD6.jpg",
+        "https://i.postimg.cc/nrXfDy7s/3734BF43-1084-4EDE-8D1B-31BFB4544822.jpg"
+    ];
+    function loadMotivationImage() {
+        const img = document.getElementById('motivation-img');
+        if (!img) return;
+        const randomImage = motivationImages[Math.floor(Math.random() * motivationImages.length)];
+        img.src = randomImage;
+        img.onclick = () => window.open(randomImage, '_blank');
+    }
+    
+    window.onload = () => { 
+        loadDatabase(); 
+        initDatePicker(); 
+        renderAllKnowledgeLists(); 
+        refreshRandom(); 
+        renderNutrients(); 
+        loadCategoryStates(); 
+        renderChatHistoryList(); 
+        renderRelapseHistory();
+        renderDailyUrgeExercise();
+        renderDailyNeuroExercise();
+        renderSupplementProtocol();
+        setInterval(updateProgress, 1000); 
+        updateProgress(); 
+        loadMotivationImage();
+        document.getElementById('refresh-motivation-btn')?.addEventListener('click', loadMotivationImage);
+        document.getElementById('refresh-urge-btn')?.addEventListener('click', () => { refreshUrgeExercise(); renderDailyUrgeExercise(); });
+        document.getElementById('refresh-neuro-btn')?.addEventListener('click', () => { refreshNeuroExercise(); renderDailyNeuroExercise(); });
+        document.getElementById('refresh-supplements-btn')?.addEventListener('click', () => renderSupplementProtocol());
+    };
+</script>
+</body>
+</html>
